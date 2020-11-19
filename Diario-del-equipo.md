@@ -5,11 +5,11 @@
 * Asignatura: Evolución y gestión de la configuración
 *  Milestone en el que se entrega la documentación: M3/M4
 ## **Miembros del grupo (en orden alfabético según apellido):**
-* Blasco Cuadrado, Reyes
-* Cardenal Gamito, Pablo
-* Cornac Fisas, José María
-* Pradas Fernández, Vanessa
-* Salado Asenjo, José
+* [Blasco Cuadrado, Reyes](https://github.com/reyblacua)
+* [Cardenal Gamito, Pablo](https://github.com/pabcargam)
+* [Cornac Fisas, José María](https://github.com/joscorfis)
+* [Pradas Fernández, Vanessa](https://github.com/vanprafer)
+* [Salado Asenjo, José](https://github.com/jossalase)
 * Sola Espinosa, Fernando Luis
 # **Resumen de total de reuniones empleadas en el equipo**
 * Total de reuniones: TR
