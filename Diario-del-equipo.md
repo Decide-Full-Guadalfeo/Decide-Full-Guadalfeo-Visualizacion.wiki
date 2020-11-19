@@ -18,7 +18,7 @@
 * Total de tiempo empleado en reuniones presenciales: TTRP
 * Total de tiempo empleado en reuniones virtuales: TTRP
 # **Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes**
-## **ACTA 2019-01**
+## **ACTA 2020-01**
 (usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)
 
 * Asistentes: A, B, C
@@ -26,6 +26,14 @@
 * Acuerdo 2019-01-01: redacción del acuerdo
 * ..
 * Acuerdo 2019-01-NN: redacción del acuerdo
+
+## **ACTA 2020-01**
+* Día: 5 de Noviembre de 2020
+* Asistentes: todos los miembros.
+* Acuerdos tomados:
+* Acuerdo 2020-01-01: redacción del acta fundacional del grupo.
+* Acuerdo 2020-01-02: discusión de las normas del grupo y redacción de las mismas en el acta.
+* Acuerdo 2020-01-03: discusión de las sanciones y/o medidas a tomar para resolución de conflictos.
 
 ## **ACTA 2019-02**
 * Asistentes: A, B, C
