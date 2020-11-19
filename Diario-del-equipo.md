@@ -31,9 +31,9 @@
 * Día: 5 de Noviembre de 2020
 * Asistentes: todos los miembros.
 * Acuerdos tomados:
-* Acuerdo 2020-01-01: redacción del acta fundacional del grupo.
-* Acuerdo 2020-01-02: discusión de las normas del grupo y redacción de las mismas en el acta.
-* Acuerdo 2020-01-03: discusión de las sanciones y/o medidas a tomar para resolución de conflictos.
+ ** Acuerdo 2020-01-01: redacción del acta fundacional del grupo.
+ ** Acuerdo 2020-01-02: discusión de las normas del grupo y redacción de las mismas en el acta.
+ ** Acuerdo 2020-01-03: discusión de las sanciones y/o medidas a tomar para resolución de conflictos.
 
 ## **ACTA 2019-02**
 * Asistentes: A, B, C
