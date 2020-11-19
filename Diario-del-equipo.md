@@ -35,6 +35,15 @@
   * Acuerdo 2020-01-02: discusión de las normas del grupo y redacción de las mismas en el acta.
   * Acuerdo 2020-01-03: discusión de las sanciones y/o medidas a tomar para resolución de conflictos.
 
+## **ACTA 2020-02**
+* Día: 19 de Noviembre de 2020
+* Asistentes: todos los miembros.
+* Acuerdos tomados:
+  * Acuerdo 2020-02-01: creación de proyecto en Clockify.
+  * Acuerdo 2020-02-02: creación de proyecto en Zenhub.
+  * Acuerdo 2020-02-03: crear wiki del proyecto.
+  * Acuerdo 2020-02-04: inclusión de tareas de documentación en Zenhub.
+
 ## **ACTA 2019-02**
 * Asistentes: A, B, C
 * Acuerdos tomados:
