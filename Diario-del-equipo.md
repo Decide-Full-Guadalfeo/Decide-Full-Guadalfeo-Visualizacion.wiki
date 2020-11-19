@@ -10,7 +10,7 @@
 * [Cornac Fisas, José María](https://github.com/joscorfis)
 * [Pradas Fernández, Vanessa](https://github.com/vanprafer)
 * [Salado Asenjo, José](https://github.com/jossalase)
-* Sola Espinosa, Fernando Luis
+* [Sola Espinosa, Fernando Luis](https://github.com/fersolesp)
 # **Resumen de total de reuniones empleadas en el equipo**
 * Total de reuniones: TR
 * Total de reuniones presenciales: TRP
