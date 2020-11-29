@@ -44,9 +44,13 @@
   * Acuerdo 2020-02-03: crear wiki del proyecto.
   * Acuerdo 2020-02-04: inclusión de tareas de documentación en Zenhub.
 
-## **ACTA 2019-02**
-* Asistentes: A, B, C
+## **ACTA 2020-03**
+* Día: 29 de Noviembre de 2020
+* Asistentes: todos los miembros.
 * Acuerdos tomados:
-* Acuerdo 2019-02-01: redacción del acuerdo
-* ..
-* Acuerdo 2019-02-NN: redacción del acuerdo
+  * Acuerdo 2020-03-01: Informe sobre los temas tratados en la reunión de representantes al resto del grupo.
+  * Acuerdo 2020-03-02: Identificación de tareas en base a las ideas presentadas en el M1.
+  * Acuerdo 2020-03-03: Aclaración inicial sobre la disposición de la interfaz gráfica de la aplicación.
+  * Acuerdo 2020-03-04: Formulación de plantillas para la gestión de incidencias y commit.
+  * Acuerdo 2020-03-05: Acuerdo de organización de ramas y flujo de trabajo.
+  * Acuerdo 2020-03-06: Reparto inicial de tareas, tanto de implementación como de documentación.
