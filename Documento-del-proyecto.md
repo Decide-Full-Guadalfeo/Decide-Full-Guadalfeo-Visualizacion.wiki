@@ -99,3 +99,5 @@ se presentará un ejercicio con una propuesta concreta de cambio en la que a par
 
 ### **Conclusiones y trabajo futuro**
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+
+### **Licencia con la que se ofrecerá el proyecto y por qué se ha elegido esa**
