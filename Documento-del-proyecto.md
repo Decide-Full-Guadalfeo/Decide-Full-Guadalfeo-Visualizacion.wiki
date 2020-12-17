@@ -77,10 +77,52 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla.
 
 ## **8. Gestión del código fuente (1.500 palabras aproximadamente)**
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
+A la hora de crear una rama en el repositorio propio del subsistema “Decide-Full-Guadalfeo-Visualización”, se deberán tener en cuenta las siguientes indicaciones:
+* El usuario que desea crear una rama deberá cerciorarse de la tarea que va a realizar en ese momento, y nombrar la misma como tal, es decir, si Pedro tiene que realizar la tarea “Task-024” entonces su rama para la realización de dicho incremento debe ser Task-024-Pedro, incluyendo su nombre en el nombramiento de la misma.
 
-* Guía de cómo y cuándo hacer commits: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Usage model del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
+**Plantilla de nombramiento de ramas: Task-XX-“Nombre”**
+* El usuario debe crear la nueva rama a partir de la ya existente “develop”. No se permite la creación a partir de la rama master, releases o de otra rama correspondiente a alguna tarea ya designada.
+
+**Insertar imagen de nombres de ramas**
+
+Una vez se ha completado la tarea designada en la rama correspondiente, el usuario deberá realizar un “pull” desde develop hacia la rama de la tarea y posteriormente se hará el “commit”. El “pull” se realizará para evitar posibles fallos a la hora de subir cambios o mergear posteriormente. La plantilla comprendida para esta acción es la siguiente:
+
+**“TASK-XX:’Nombre de la task’-‘Nombre del usuario/persona’-‘Tipo’”**
+* TASK-XX: Se debe especificar el número de la tarea, la cual también se ha especificado en la creación de la rama.
+* Nombre de la task: Se trata del nombre que se le ha dado en ZenHub, el cual resume el objetivo o incremento que se consigue al realizar dicha tarea.
+* Nombre del usuario/persona: Se deberá especificar el nombre de la persona que ha realizado la tarea o incremento, o el usuario en el caso de la existencia nombres comunes o parecidos entre los miembros del grupo.
+* Tipo: Se corresponde con el tipo de tarea. Dentro de este diferenciamos entre los siguientes: 
+> * Prueba: Realización de pruebas dentro del sistema
+> * Correcciones: Arreglos y mejoras del código desarrollado o ya existente.
+> * Estilo: Mejoras visuales en las vistas realizadas o ya existentes.
+> * Funcionalidad: Toda tarea que suponga un incremento y no se encuentre reflejada en uno de los tipos mencionados anteriormente.
+
+**Insertar imagen de commits ya hechos**
+
+Para terminar el proceso, al realizar el “commit”, los cambios se verán reflejados en la rama correspondiente a la tarea, pero no en develop, por lo que deberemos realizar un “merge”. Para poder “mergear” la persona que desee realizar la acción, deberá informar al resto de miembros sobre ello y, al menos un componente del grupo, tendrá que supervisarle para evitar posibles errores.
+Una vez se encuentren ambos o varios miembros en llamada, se realizará un “Pull-Request” y se “mergeará” la rama de la tarea en la develop, dejando el texto especificado en el “commit” como el texto que se mostrará posteriormente al entrar en la rama develop, mostrando así una visión general de todos los cambios realizados y quiénes se han encargado de los mismos. 
+
+**Insertar imagen de la vista general de master con los commits hechos**
+
+Por otro lado, el proyecto general está compuesto por 4 subsistemas los cuales han formado una organización en GitHub con el nombre “Decide-Full-Guadalfeo.” Dentro de esta, se han creado 4 repositorios correspondientes a cada uno de los subsistemas elegidos y uno general donde se incluirán los cambios de todos los grupos y poder obtener aquellos recursos necesarios para algunos subsistemas que deben proporcionarlos otros.
+Los cambios que necesiten ir al repositorio general, deberán ser subidos por alguno de los representantes de un grupo y debe notificar el cambio realizado por medios de comunicación, como “Discord” o “WhatsApp”. Después de dicha notificación, los representantes del grupo deben realizar un “pull” a la rama “master” del repositorio individual del subsistema para obtener dichos cambios y mantener el repositorio lo más actualizado posible en todo momento.
+
+Posteriormente se deberá realizar la misma acción, pero esta vez desde la rama “master” a “develop” del repositorio propio del subsistema, pudiendo los miembros así, trabajar con la última versión conocida del proyecto global.
+
+Respecto a la gestión de nuestro subsistema, el equipo ha basado su flujo de trabajo del proyecto en GitFlow. Para la organización del trabajo, se dispondrá de las siguientes ramas indispensables para la correcta realización del proyecto:
+
+* “Master”: Se trata de la rama principal y en la que se encontrará la versión más actualizada en cuanto al contenido general del proyecto completo, ya que, como se ha explicado anteriormente, los cambios realizados en el repositorio general de la organización se deberán “mergear” en la master del subsistema y posteriormente a “Develop”. Además, al final de cada sprint se añadirán los incrementos producidos a lo largo del mismo que se encuentran en “Develop”.
+* “Develop”: se trata de la rama en la que se van introduciendo las nuevas funcionalidades (“features”), tareas o incrementos finalizados hasta el momento. Dicho código conformará la siguiente versión planificada del proyecto, como se ha comentado antes.
+* Ramas de tareas: Como se ha comentado con anterioridad, se deberá crear una rama por cada tarea que se vaya a realizar. Estas deben partir de la rama “Develop”, nunca desde “Master” o cualquier otra rama ya creada. El nombramiento de las mismas viene definida al principio del presente apartado. Tras la finalización de las mismas, se deberán incluir los cambios en “Develop” y borrar la rama previa correspondiente a la tarea.
+* Release: Rama destinada a la preparación y despliegue de los incrementos realizados a lo largo del “sprint”. Esta rama deberá obtener dichos cambios de “Master”, donde se habrán “mergeado” previamente desde “Develop”. Para cada “Release” que se realice, se deberá crear una “Release” dentro del mismo GitHub, siguiendo la política de versionado que describimos a continuación.
+
+**Insertar imagen de uso de gitflow**
+
+Para finalizar y referente a la política de versionado que se va a emplear, la siguiente nomenclatura, XX.YY.ZZ, se corresponde con la utilizada para las “releases” que surjan al finalizar cada sprint.  Estas siglas se corresponden con los siguientes conceptos:
+* XX: Se corresponde con cambios que afecten a funcionalidades completas del sistema.
+* YY: Aquellos cambios o incrementos que afecten de menos manera a las funcionalidades del sistema.
+* ZZ: Correcciones de fallos, los conocidos “bugs” o cualquier cambio menor que no afecte a la puesta en producción del proyecto.
+
 
 ## **9. Gestión de la construcción e integración continua (1.500 palabras aproximadamente)**
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
