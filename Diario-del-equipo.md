@@ -54,3 +54,18 @@
   * Acuerdo 2020-03-04: Formulación de plantillas para la gestión de incidencias y commit.
   * Acuerdo 2020-03-05: Acuerdo de organización de ramas y flujo de trabajo.
   * Acuerdo 2020-03-06: Reparto inicial de tareas, tanto de implementación como de documentación.
+
+## **ACTA 2021-01**
+* Día: 02 de Enero de 2021
+* Asistentes: todos los miembros.
+* Acuerdos tomados:
+  * Acuerdo 2021-01-01: Revisión de las tareas fijadas, cuál es su avance:
+     1. Fernando: mostrado de resultados finalizado y mostrado de estadísticas a finalizar.
+     2. José María y José: Web Responsive, modo nocturno y menú desplegable completados.
+     3. Vanessa y Pablo: Generación de las gráficas, en proceso de automatización en su generación en base a los datos de "postprocesado".
+     4. Reyes: Bot de Telegram y exportación a PDF completados.
+  * Acuerdo 2021-01-02: Asignación de las últimas tareas:
+     1. Creación de paginas About Us/ Contact Us - José.
+     2. Traducción de la pagina - Reyes y Fernando.
+     3. Botones de compartir en redes sociales - José.
+     4. Añadir desplegable en la vista prueba para ir a las diferentes secciones de la votación - José María.
