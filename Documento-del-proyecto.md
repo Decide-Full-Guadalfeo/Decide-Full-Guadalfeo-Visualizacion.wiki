@@ -44,6 +44,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 |Salado Asenjo, José| HH      |XX	 |YY   |ZZ     |II	|Descripción breve |
 |Sola Espinosa, Fernando Luis| HH      |XX	 |YY   |ZZ     |II	|Descripción breve |
 |TOTAL               |tHH      |tXX      |tYY  |tZZ    |tII     |Descripción breve |
+
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
 * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
