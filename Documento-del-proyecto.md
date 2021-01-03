@@ -114,29 +114,17 @@ Una incidencia de deficiencia será abierta una vez se haya detectado alguna pos
 La plantilla que será usada para gestionar estas incidencias de deficiencias deberá contar con los siguientes datos:
 
 * Titulo: El nombre que se le dará a la tarea. Deberá ser breve y contar con la suficiente información para que no se complique el reconocer la finalidad de dicha tarea. 
-
 * Descripción: Uno o dos párrafos de texto que complementen al título. Su finalidad es la de aclarar con un mayor grado de exactitud lo mencionado en el título con todas las acciones que han sido realizadas para la corrección de la deficiencia.
-
 * Fecha: La fecha en la que ha sido realizada la corrección de la deficiencia en formato ‘dd/mm/yyyy’.
-
 * Prioridad: Indica la importancia de solventar dicha deficiencia. Si esa deficiencia tiene relación con muchos otros módulos (en el caso del código, dependencias; en caso de documentación, referencias), la existencia de esta deficiencia puedo generar mayor peligro por lo que la prioridad para su corrección será por ende mas alta.
-
 * Quien registra la deficiencia: Se nombrará a la persona que notifique su detección al equipo de desarrollo con el fin de que poner en conocimiento de este la deficiencia.
-
 * Encargado: Se nombrará a la persona que ha solventado la deficiencia. Sera su responsabilidad que la deficiencia haya sido solventada o no sin provocar otros fallos.
-
 * Etiqueta: Se indicará a que tipo pertenece la incidencia con fin de clasificarlas y poder localizarla con mayor facilidad. Estas etiquetas pueden ser:
-
-* Documentación: Si la incidencia es encontrada en algún documento de texto ya sea desde faltas de ortografía a fallos estructurales o de cohesión y coherencia.
-
-* Prueba: Si la incidencia forma parte de alguna de las pruebas que se realizan sobre el sistema para probar su funcionamiento.
-
-* Deficiencia: Si la incidencia es producida por algún elemento importante del código que cause su mal funcionamiento en el sistema o dejándolo imperfecto.
-
+  * Documentación: Si la incidencia es encontrada en algún documento de texto ya sea desde faltas de ortografía a fallos estructurales o de cohesión y coherencia.
+  * Prueba: Si la incidencia forma parte de alguna de las pruebas que se realizan sobre el sistema para probar su funcionamiento.
+  * Deficiencia: Si la incidencia es producida por algún elemento importante del código que cause su mal funcionamiento en el sistema o dejándolo imperfecto.
 * Detonante: Donde se indicará exhaustivamente cada uno de los pasos y acciones a seguir para obtener dicha deficiencia.
-
 * Resultado esperado: Se explicará en un número limitado de líneas lo que esperamos que el sistema nos devuelva desde el punto de vista de haber seguido los pasos mencionados en el detonante.
-
 * Apuntes adicionales: Fragmentos de texto opcionales donde se podrá añadir información adicional sobre la deficiencia en cuestión. No es de uso obligatorio, pero es el encargado de corregir dicha deficiencia el que decidirá si agregar o no información que el vea relevante aportar, tales como qué tipo de arreglo solucionó la deficiencia o por qué razón la escogió de entre otras opciones. 
 
 Finalmente se realizaría el ‘’commit’’ con toda la información anterior para definir completamente la deficiencia y que el equipo de trabajo pueda ver que ya se ha solventado. También será útil para comprender fácilmente la deficiencia en si sin haberle dedicado un exhaustivo estudio a esta puesto que solo se necesitará de una lectura de todo para su comprensión.
