@@ -60,7 +60,31 @@ se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción.
 
 ## **6. Entorno de desarrollo (800 palabras aproximadamente)**
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+A la hora de crear código fuente, muchas veces necesitamos un buen editor para escribir nuestro código, un compilador a mano o interprete según corresponda a nuestro lenguaje de programación y una conexión a su base de datos fácil y rápida si es que utilizamos.
+
+Muchas veces necesitamos escoger para nuestro lenguaje un Entorno de Desarrollo Integrado (IDE).
+
+Un entorno de desarrollo integrado o en inglés Integrated Development Environment (IDE) es un programa compuesto por un conjunto de herramientas para un programador.   Los IDEs proveen un marco de trabajo amigable para la mayoría de los lenguajes de programación. En algunos lenguajes, un IDE puede funcionar como un sistema en tiempo de ejecución, en donde se permite utilizar el lenguaje de programación en forma interactiva, sin necesidad de trabajo orientado a archivos de texto.
+
+En Decide-visualización, hemos dedicado un breve espacio de tiempo a dedicir cuál entorno de desarrollo íbamos a utilizar. Esto es debido a que preferimos utilizar entre todos uno mismo, por si se producía cualquier tipo de problema, saber resolverlo, además de poder usar pluggins que nos ayuden a todos.
+
+Teniamos una opción clara, Visual Studio Code, la cual todos ya conociamos y habímos usado antes. No solo su familiaridad nos daba una ventaja si noq ue haciendo un estudio de otros posibles IDEs vimos que Visual Studio era la que, de forma gratuita, poseí al amayor cantidad de pluggins y las mayores facilidades para usar github.
+
+Visual Studio es un editor de código fuente desarrollado por Microsoft para Windows, Linux y macOS. Este es bastante famoso en nuestro entorno y se usa muchas veces para desarrollar código tanto en el entorno profesional como el nuestro propio en la escuela de informática. Además Visual Studio posee una gran comunidad que no para de incorporar diariamente pluggins que ayudan al desarrollador a programar de la forma mas cómoda.
+
+Finalmente, nos decantamos por Visual Studio Code porque ofrecía una visión rápida y simple de los cambios que se hacían en los archivos de cara al uso de Github y sus correspondientes commits, pull requests… Cosa que nos ha facilitado mucho la comprobación de posibles conflictos y problemas con relación a lo encontrado en la rama “master”. Además, Visual Studio nos permitía que, una vez cambiada la rama de git en la que nos encontrábamos, se actualizasen rápidamente todos los archivos a los encontrados en esta nueva rama. Al mismo tiempo también nos permitía directamente desde el IDE anular alguno de los cambios para que no se añadieran al commit que fuéramos a realizar y de esta forma nos librarnos de algunos errores entre los archivos que van a ser subidos a github.
+
+Gracias al uso de un IDE tenemos un editor de código fuente con herramientas de construcción automática y también herramientas para la depuración que nos pueden ser muy útiles para detectar errores en el código que el equipo desarrolle y su fácil arreglo. Estas herramientas en concreto han sido muy utilizadas por todos los integrantes del grupo y nos han ayudado a arreglar muchos de los problemas encontrados.
+
+Es por ello, que el equipo empezó a utilizar Visual Studio Code como entorno de desarrollo. Para instalarlo, Descargamos desde la página oficial de Visual Studio el archivo ejecutable que instala el IDE para instalarlo en nuestros dispositivos, en nuestro caso todos usamos Windows. Antes de continuar, es necesario realizar una serie de pasos para poder utilizar Visual Studio y posteriormente desarrollar Decide en él:
+
+    Tener acceso al repositorio de GitHub del equipo
+    Clonar este repositorio en nuestro equipo en la carpeta compartida con la maquina virtual de ubuntu.
+    Abrir, ahora sí, Visual Studio Code.
+    Finalmente, para abrir la carpeta que contiene el proyecto y empezar a trabajar, seguimos la siguiente ruta: File > Open Folder…
+    Ya estamos utilzando el proyecto de Decide. Para nuestro módulo, visualización, nos centraremos en el archivo visualizer.html, que está en la siguiente ruta: decide > visualizer > templates > visualizer > visualizer.html
+
+Para trabajar en Decide, hemos utilizado los lenguajes de programación acordes a la visualización del proyecto, tales como HTML5, JavaScript, jQuery y Python. Para la exportación del pdf, hemos utilizado la librería de jsPDF. Luego, para la exportación de Excel, hemos utilizado un par de métodos hechos con Python. Para la creación de las gráficas de barras y de “queso”, hemos utilizado la librería de morris.js.
 
 ## **7. Gestión de incidencias (1.500 palabras aproximadamente)**
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso.
