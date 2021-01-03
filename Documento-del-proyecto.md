@@ -105,21 +105,37 @@ Para trabajar en Decide, hemos utilizado los lenguajes de programación acordes 
 
 ## **7. Gestión de incidencias (1.500 palabras aproximadamente)**
 Una incidencia de deficiencia será abierta una vez se haya detectado alguna posible imperfección dentro del sistema que arruine la experiencia del usuario. Tras esto, la persona notificará la existencia de una deficiencia con una breve descripción para saber localizarlo. El equipo de desarrollo generara una nueva tarea de corrección de la deficiencia que posteriormente se asignara un encargado. Este encargado utilizará la información que se facilitó y intentará solventar la deficiencia. Una vez corregida y sin fallos se procederá a hacer ‘’commit’’ con todos los cambios realizados que solventan la deficiencia.
+
 La plantilla que será usada para gestionar estas incidencias de deficiencias deberá contar con los siguientes datos:
-•	Titulo: El nombre que se le dará a la tarea. Deberá ser breve y contar con la suficiente información para que no se complique el reconocer la finalidad de dicha tarea. 
-•	Descripción: Uno o dos párrafos de texto que complementen al título. Su finalidad es la de aclarar con un mayor grado de exactitud lo mencionado en el título con todas las acciones que han sido realizadas para la corrección de la deficiencia.
-•	Fecha: La fecha en la que ha sido realizada la corrección de la deficiencia en formato ‘dd/mm/yyyy’.
-•	Prioridad: Indica la importancia de solventar dicha deficiencia. Si esa deficiencia tiene relación con muchos otros módulos (en el caso del código, dependencias; en caso de documentación, referencias), la existencia de esta deficiencia puedo generar mayor peligro por lo que la prioridad para su corrección será por ende mas alta.
-•	Quien registra la deficiencia: Se nombrará a la persona que notifique su detección al equipo de desarrollo con el fin de que poner en conocimiento de este la deficiencia.
-•	Encargado: Se nombrará a la persona que ha solventado la deficiencia. Sera su responsabilidad que la deficiencia haya sido solventada o no sin provocar otros fallos.
-•	Etiqueta: Se indicará a que tipo pertenece la incidencia con fin de clasificarlas y poder localizarla con mayor facilidad. Estas etiquetas pueden ser:
-▬	Documentación: Si la incidencia es encontrada en algún documento de texto ya sea desde faltas de ortografía a fallos estructurales o de cohesión y coherencia.
-▬	Prueba: Si la incidencia forma parte de alguna de las pruebas que se realizan sobre el sistema para probar su funcionamiento.
-▬	Deficiencia: Si la incidencia es producida por algún elemento importante del código que cause su mal funcionamiento en el sistema o dejándolo imperfecto.
-•	Detonante: Donde se indicará exhaustivamente cada uno de los pasos y acciones a seguir para obtener dicha deficiencia.
-•	Resultado esperado: Se explicará en un número limitado de líneas lo que esperamos que el sistema nos devuelva desde el punto de vista de haber seguido los pasos mencionados en el detonante.
-•	Apuntes adicionales: Fragmentos de texto opcionales donde se podrá añadir información adicional sobre la deficiencia en cuestión. No es de uso obligatorio, pero es el encargado de corregir dicha deficiencia el que decidirá si agregar o no información que el vea relevante aportar, tales como qué tipo de arreglo solucionó la deficiencia o por qué razón la escogió de entre otras opciones. 
+
+*Titulo: El nombre que se le dará a la tarea. Deberá ser breve y contar con la suficiente información para que no se complique el reconocer la finalidad de dicha tarea. 
+
+*Descripción: Uno o dos párrafos de texto que complementen al título. Su finalidad es la de aclarar con un mayor grado de exactitud lo mencionado en el título con todas las acciones que han sido realizadas para la corrección de la deficiencia.
+
+*Fecha: La fecha en la que ha sido realizada la corrección de la deficiencia en formato ‘dd/mm/yyyy’.
+
+*Prioridad: Indica la importancia de solventar dicha deficiencia. Si esa deficiencia tiene relación con muchos otros módulos (en el caso del código, dependencias; en caso de documentación, referencias), la existencia de esta deficiencia puedo generar mayor peligro por lo que la prioridad para su corrección será por ende mas alta.
+
+*Quien registra la deficiencia: Se nombrará a la persona que notifique su detección al equipo de desarrollo con el fin de que poner en conocimiento de este la deficiencia.
+
+*Encargado: Se nombrará a la persona que ha solventado la deficiencia. Sera su responsabilidad que la deficiencia haya sido solventada o no sin provocar otros fallos.
+
+*Etiqueta: Se indicará a que tipo pertenece la incidencia con fin de clasificarlas y poder localizarla con mayor facilidad. Estas etiquetas pueden ser:
+
+*Documentación: Si la incidencia es encontrada en algún documento de texto ya sea desde faltas de ortografía a fallos estructurales o de cohesión y coherencia.
+
+*Prueba: Si la incidencia forma parte de alguna de las pruebas que se realizan sobre el sistema para probar su funcionamiento.
+
+*Deficiencia: Si la incidencia es producida por algún elemento importante del código que cause su mal funcionamiento en el sistema o dejándolo imperfecto.
+
+*Detonante: Donde se indicará exhaustivamente cada uno de los pasos y acciones a seguir para obtener dicha deficiencia.
+
+*Resultado esperado: Se explicará en un número limitado de líneas lo que esperamos que el sistema nos devuelva desde el punto de vista de haber seguido los pasos mencionados en el detonante.
+
+*Apuntes adicionales: Fragmentos de texto opcionales donde se podrá añadir información adicional sobre la deficiencia en cuestión. No es de uso obligatorio, pero es el encargado de corregir dicha deficiencia el que decidirá si agregar o no información que el vea relevante aportar, tales como qué tipo de arreglo solucionó la deficiencia o por qué razón la escogió de entre otras opciones. 
+
 Finalmente se realizaría el ‘’commit’’ con toda la información anterior para definir completamente la deficiencia y que el equipo de trabajo pueda ver que ya se ha solventado. También será útil para comprender fácilmente la deficiencia en si sin haberle dedicado un exhaustivo estudio a esta puesto que solo se necesitará de una lectura de todo para su comprensión.
+
 Un posible ejemplo de esta situación sería una empresa software que en uno de sus proyectos recién desplegados se les ha escapado un error de funcionalidad o imperfección en el sistema como podría ser un botón que no redirecciona a donde debería. Un usuario del sistema lo detecta e inmediatamente procede a comunicárselo a los administradores de cualquier forma (pueda ser por correo electrónico o por un apartado que gestione incidencias) posible. Al llegar la notificación a manos del equipo responsable, ellos generarán una tarea de corrección de dicha deficiencia en la funcionalidad de dicho hiperenlace. A esta nueva tarea se le asignará un encargado responsable de solventarla. Una vez solucionada la imperfección, el encargado subirá los cambios al sistema y en el ‘’commit’’ proporcionará toda la información que facilité la comprensión del problema, así como la solución escogida por el responsable. Una vez el sistema es actualizado y desplegado, con la imperfección ya corregida, se permanece a la espera de notificaciones de otro tipo de incidencias por parte de los usuarios.
 
 
