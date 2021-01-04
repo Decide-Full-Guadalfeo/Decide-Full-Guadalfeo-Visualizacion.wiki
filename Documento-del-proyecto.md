@@ -124,14 +124,16 @@ La plantilla que será usada para gestionar estas incidencias externas deberá c
 * Que subsistema se ve afectado por la incidencia: El módulo del sistema que se ve afectado por el error.
 * Encargado: Se nombrará a la persona que ha solventado la deficiencia. Sera su responsabilidad que dicha haya sido solventada o no, sin provocar otros fallos. La asignación le corresponderá al Equipo de Desarrollo encargado de solucionar el error.
 * Etiqueta: Se indicará a que tipo pertenece la incidencia con fin de clasificarlas y poder localizarla con mayor facilidad. Estas etiquetas pueden ser:
- * Deficiencia: Si la incidencia es producida por algún elemento importante del código que cause su mal funcionamiento en el sistema o dejándolo imperfecto.
- * Interna: Si la incidencia es registrada por un miembro del Equipo de Desarrollo encargado del subsistema que presenta errores, y además no afecta al resto de subsistemas de manera directa.
- * Externa: Si la incidencia es registrada por un miembro de un Equipo de Desarrollo ajeno al subsistema que presenta errores, y además estos afectan al resto de subsistemas de forma directa.
+> * Deficiencia: Si la incidencia es producida por algún elemento importante del código que cause su mal funcionamiento en el sistema o dejándolo imperfecto.
+> * Interna: Si la incidencia es registrada por un miembro del Equipo de Desarrollo encargado del subsistema que presenta errores, y además no afecta al resto de subsistemas de manera directa.
+> * Externa: Si la incidencia es registrada por un miembro de un Equipo de Desarrollo ajeno al subsistema que presenta errores, y además estos afectan al resto de subsistemas de forma directa.
 * Detonante: Donde se indicará exhaustivamente cada uno de los pasos y acciones a seguir para obtener dicho error.
 * Resultado esperado: Se explicará en un número limitado de líneas lo que esperamos que el sistema nos devuelva de haber seguido los pasos mencionados en el detonante.
 * Apuntes adicionales: Fragmentos de texto opcionales donde se podrá añadir información adicional sobre la incidencia en cuestión. No es de uso obligatorio, pero es el encargado de corregir dicha deficiencia el que decidirá si agregar o no información que el vea relevante aportar, tales como el tipo de arreglo que solucionó el contratiempo o por qué razón escogió ese de entre otras posibles opciones.
 
 Finalmente se realizaría el ‘’commit’’ con la solución aplicada para dicho error y que posteriormente el resto del Equipo de Desarrollo pueda ver que ya se ha solventado y como. También será útil para comprender fácilmente el problema en si sin haberle dedicado un exhaustivo estudio a esta puesto que solo se necesitará de una lectura de todo para su comprensión. 
+
+**Insertar imagen de Incidencia Externa**
 
 Una incidencia interna será abierta una vez se haya detectado alguna posible imperfección dentro del sistema realizado propiamente por el equipo de desarrollo encargado de ese modulo que arruine la experiencia del usuario. Tras esto, la persona notificará la existencia de una deficiencia con una breve descripción para saber localizarlo. El equipo de desarrollo generara una nueva tarea de corrección del error que posteriormente se asignara un encargado. Este encargado utilizará la información que se facilitó e intentará solventar la deficiencia. Una vez corregida y sin fallos se procederá a hacer ‘’commit’’ con todos los cambios realizados que solucionan el problema.
 
@@ -144,14 +146,16 @@ La plantilla que será usada para gestionar estas incidencias internas deberá c
 * Quien registra la incidencia: Se nombrará a la persona que notifique su detección al equipo de desarrollo, con el fin de poner en conocimiento sobre el problema.
 * Encargado: Se nombrará a la persona que ha solventado la deficiencia. Sera su responsabilidad que dicha haya sido solventada o no, sin provocar otros fallos.
 * Etiqueta: Se indicará a que tipo pertenece la incidencia con fin de clasificarlas y poder localizarla con mayor facilidad. Estas etiquetas pueden ser:
- * Deficiencia: Si la incidencia es producida por algún elemento importante del código que cause su mal funcionamiento en el sistema o dejándolo imperfecto.
- * Interna: Si la incidencia es registrada por un miembro del Equipo de Desarrollo encargado del subsistema que presenta errores, y además no afecta al resto de subsistemas de manera directa.
- * Externa: Si la incidencia es registrada por un miembro de un Equipo de Desarrollo ajeno al subsistema que presenta errores, y además estos afectan al resto de subsistemas de forma directa.
+> * Deficiencia: Si la incidencia es producida por algún elemento importante del código que cause su mal funcionamiento en el sistema o dejándolo imperfecto.
+> * Interna: Si la incidencia es registrada por un miembro del Equipo de Desarrollo encargado del subsistema que presenta errores, y además no afecta al resto de subsistemas de manera directa.
+> * Externa: Si la incidencia es registrada por un miembro de un Equipo de Desarrollo ajeno al subsistema que presenta errores, y además estos afectan al resto de subsistemas de forma directa.
 * Detonante: Donde se indicará exhaustivamente cada uno de los pasos y acciones a seguir para obtener dicho error.
 * Resultado esperado: Se explicará en un número limitado de líneas lo que esperamos que el sistema nos devuelva de haber seguido los pasos mencionados en el detonante.
 * Apuntes adicionales: Fragmentos de texto opcionales donde se podrá añadir información adicional sobre la incidencia en cuestión. No es de uso obligatorio, pero es el encargado de corregir dicha deficiencia el que decidirá si agregar o no información que el vea relevante aportar, tales como el tipo de arreglo que solucionó el contratiempo o por qué razón escogió ese de entre otras posibles opciones.
 
 Finalmente se realizaría el ‘’commit’’ con la solución aplicada para dicho error y que posteriormente el resto del Equipo de Desarrollo pueda ver que ya se ha solventado y como. También será útil para comprender fácilmente el problema en si sin haberle dedicado un exhaustivo estudio a esta puesto que solo se necesitará de una lectura de todo para su comprensión.
+
+**Insertar imagen de Incidencia Interna**
 
 Un posible ejemplo de esta situación sería una empresa software que en uno de sus proyectos recién desplegados se les ha escapado un error de funcionalidad o imperfección en el sistema como podría ser un botón que no redirecciona a donde debería. El encargado de mantener ese módulo del sistema lo detecta e inmediatamente procede a comunicárselo al Equipo de Desarrollo de cualquier forma (pueda ser por correo electrónico o por un apartado que gestione incidencias) posible. Al llegar la notificación a manos del equipo responsable, ellos generarán una tarea de corrección de dicha deficiencia en la funcionalidad de dicho hiperenlace. A esta nueva tarea se le asignará un encargado responsable de solventarla. Una vez solucionada la imperfección, el encargado subirá los cambios al sistema y en el ‘’commit’’ proporcionará toda la información que facilité la comprensión del problema, así como la solución escogida por el responsable. Una vez el sistema es actualizado y desplegado, con la imperfección ya corregida, se permanece a la espera de notificaciones de otro tipo de incidencias por parte de los usuarios.
 
