@@ -53,11 +53,15 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
 * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 ## **3. Integración con otros equipos**
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
+Los equipos con los que nos hemos integrado son los siguientes:
+* [Decide-Full-Guadalfeo-Autentificación](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Autentificacion)
+* [Decide-Full-Guadalfeo-Cabina](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina)
+* [Decide-Full-Guadalfeo-Votaciones](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Votaciones)
 
-* Nombre-del-equipo: breve descripción de la integración
-* Nombre-del-equipo: breve descripción de la integración
-* Nombre-del-equipo: breve descripción de la integración
+El motivo de la integración con estos equipos específicos es el conocimiento previo de su forma de trabajo y calidad del mismo, así como las relaciones establecidas entre algunos de los miembros en años anteriores. A pesar de ser el grupo final de la cadena, lo que nos hacía depender de los datos generados en post-procesado, subsistema que no pertenece a ningún equipo, gracias a la comunicación establecida entre los distintos equipos, hemos conseguido realizar incrementos significativos requiriendo varios cambios a los subsistemas citados anteriormente.
+
+La integración de los distintos subsistemas se realiza en un repositorio general dentro de la organización. Cada subsistema tiene una rama específica donde se han ido añadiendo cambios significativos. Una vez se ha concretado una fecha específica, los representantes de cada grupo se han reunido y, mediante "Pull-Request" han integrado el trabajo realizado en la rama develop para mitigar los posibles conflictos encontrados, y posteriormente en master.
+
 ## **4. Descripción del sistema (1.500 palabras aproximadamente)**
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
 
