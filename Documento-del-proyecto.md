@@ -120,7 +120,7 @@ La plantilla que será usada para gestionar estas incidencias externas deberá c
 * Descripción: Uno o dos párrafos de texto que complementen al título. Su finalidad es la de aclarar con un mayor grado de exactitud lo mencionado en el título con todas las acciones que han sido realizadas para la corrección de la deficiencia.
 * Fecha: La fecha en la que ha sido realizada la corrección del error en formato ‘dd/mm/yyyy’.
 * Prioridad: Indica la importancia de solventar dicha deficiencia. Si esta tiene relación con muchos otros módulos (en el caso del código, dependencias; en caso de documentación, referencias), la existencia de esta deficiencia puedo generar mayor peligro por lo que la prioridad para su corrección será por ende más alta.
-* Equipo de Desarrollo que registra la incidencia: Se nombrará al Equipo de Desarrollo y más específicamente que miembro del mismo notifica su detección al equipo de desarrollo, con el fin de poner en conocimiento sobre el problema.
+* Equipo de Desarrollo que registra la incidencia: Se nombrará al Equipo de Desarrollo que notifica su detección al Equipo correspondiente, con el fin de poner en conocimiento sobre el problema.
 * Que subsistema se ve afectado por la incidencia: El módulo del sistema que se ve afectado por el error.
 * Encargado: Se nombrará a la persona que ha solventado la deficiencia. Sera su responsabilidad que dicha haya sido solventada o no, sin provocar otros fallos. La asignación le corresponderá al Equipo de Desarrollo encargado de solucionar el error.
 * Etiqueta: Se indicará a que tipo pertenece la incidencia con fin de clasificarlas y poder localizarla con mayor facilidad. Estas etiquetas pueden ser:
@@ -132,6 +132,8 @@ La plantilla que será usada para gestionar estas incidencias externas deberá c
 * Apuntes adicionales: Fragmentos de texto opcionales donde se podrá añadir información adicional sobre la incidencia en cuestión. No es de uso obligatorio, pero es el encargado de corregir dicha deficiencia el que decidirá si agregar o no información que el vea relevante aportar, tales como el tipo de arreglo que solucionó el contratiempo o por qué razón escogió ese de entre otras posibles opciones.
 
 Finalmente se realizaría el ‘’commit’’ con la solución aplicada para dicho error y que posteriormente el resto del Equipo de Desarrollo pueda ver que ya se ha solventado y como. También será útil para comprender fácilmente el problema en si sin haberle dedicado un exhaustivo estudio a esta puesto que solo se necesitará de una lectura de todo para su comprensión. 
+
+Cabe mencionar que en nuestro caso específico, las incidencias serán dadas de altas en el repositorio de nuestro propio subsistema (subsistema afectado), de manera que se notificará al Equipo encargado de resolver el error mediante otras vías como pueden ser Discord, Whatsapp, llamadas de teléfono, etc.
 
 **Insertar imagen de Incidencia Externa**
 
