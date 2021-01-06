@@ -290,6 +290,12 @@ Además, la última versión del sistema debe encontrarse siempre disponible en 
 Antes de realizar la entrega, todos los miembros del grupo deberán hacer una revisión exhaustiva del correcto funcionamiento del sistema, tanto en local como en remoto, así como de la documentación del proyecto, en busca de imperfecciones o posibles mejoras. En el caso de detectar errores, se deberán corregir con la mayor brevedad posible dentro del plazo establecido, es decir, antes del 18 de Enero de 2021 a las 09:59:59.
 Entendemos que la modificación posterior a esta fecha del código del sistema, como de la documentación escrita se considerará el proyecto como no presentado por defecto, lo que conlleva al demérito del mismo.
 
+Los entregables de documentación en cuestión serán tres: 
+* Portada: Donde se presentará a los miembros que componen el equipo de desarrollo en su totalidad.
+* Documentación del proyecto: Donde vendrá representada la gestión de la información del proyecto en toda su duración. Como nos desenvolveremos ante cualquier posible situación quedará registrado en este documento.
+* Diario del equipo: Donde se verán archivadas, junto con los miembros que forman el equipo, las distintas actas de todas las reuniones que se han ido realizando a lo largo del proyecto, junto con las tareas realizadas en todo momento y las tareas planteadas hasta la próxima reunión.
+
+
 ## **11. Ejercicio de propuesta de cambio**
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
