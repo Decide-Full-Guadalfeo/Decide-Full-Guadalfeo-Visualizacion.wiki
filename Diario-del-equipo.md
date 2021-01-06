@@ -69,3 +69,10 @@
      2. Traducción de la pagina - Reyes y Fernando.
      3. Botones de compartir en redes sociales - José.
      4. Añadir desplegable en la vista prueba para ir a las diferentes secciones de la votación - José María.
+
+## **ACTA 2021-02**
+* Día: 06 de Enero de 2021
+* Asistentes: todos los miembros.
+* Acuerdos tomados:
+  * Acuerdo 2021-02-01: Revisión que a todos los componentes del equipo se le ejecute correctamente el sistema y todas las funciones.
+  * Acuerdo 2021-02-02: Se realiza el "mergeo" de la rama "develop" con las funcionalidades desarrolladas hasta el momento a la rama "master". A continuación se han traspasado estos cambios también a la rama "releases" y, finalmente, a partir de ella, se ha creado la "release" correspondiente al hito "M2".
