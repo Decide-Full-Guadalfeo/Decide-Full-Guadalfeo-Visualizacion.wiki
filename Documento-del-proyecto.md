@@ -249,19 +249,12 @@ En cuanto al principio número cuatro, que indica la necesidad de que todos los 
 
 
 ## **10. Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)**
-Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
+Una vez se acerca la fecha de entrega del sprint y los incrementos se encuentran en la rama “Master”, podemos generar las liberaciones. Para ello, “mergearemos” los cambios en la rama “releases”, de donde crearemos la liberación gracias a la herramienta destinada para ello que nos ofrece GitHub.
 
-* Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
-* Proceso definido para el despliegue
-* Proceso definido para las entregas
-* Política de nombrado e identificación de los entregables
-## **11. Ejercicio de propuesta de cambio**
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
+**Insetar imagen de donde crear la release**
 
-## **12. Conclusiones y trabajo futuro**
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+Las liberaciones deberán nombrarse de la siguiente forma: **MX-XX.YY.ZZ**, donde MX es el entregable correspondiente a la liberación, es decir M2, M3 o M4, y XX.YY.ZZ es la política de versionado explicada en el apartado de gestión del código fuente. Las “releases” se deberán crear a partir de la rama “releases” previamente actualizada, y se tendrá que añadir una descripción de los incrementos realizados en el entregable dentro del campo destinado para ello, y la elección de la licencia con la que se ofrece el proyecto (“**GNU AGPLv3**”), que podemos ver su justificación a continuación.
 
-## **13. Elección de la licencia con la que se ofrecerá el proyecto**
 Para la elección de una licencia debemos partir de ciertas consideraciones consensuadas entre todos los miembros del grupo. En primer lugar, hemos estimado que, al tratarse de un proyecto educativo, basado en uno ya desarrollado, y su único fin es el de aprender, se elija una licencia de uso poco restrictiva, que permita descargar el código fuente, su ejecución y modificación, pero siempre mostrando estas modificaciones por el interés de aprender y mejorar nuestras habilidades. Además, no perseguimos ningún tipo de monetización en base al código que desarrollemos, pero tampoco cerramos la puerta a que otras personas pudieran lucrarse del mismo, o de las modificaciones que pudieran realizarle, siempre bajo su propia responsabilidad pues, como hemos dicho, es un proyecto educativo del que no nos hacemos responsables si se emplea en un ámbito distinto a este. Según estas ideas, la licencia a seleccionar debería ser del tipo permisiva, "GPL-like" o "copyleft".
 
 En este punto, expliquemos brevemente el tipo de licencias que podemos encontrar a día de hoy dentro de aquellas de tipo FLOSS (software libre):
@@ -283,3 +276,22 @@ Como podemos ver por este breve resumen de la licencia, encaja en todos los sent
 7. **Conclusión**: no se debe propagar o modificar código a excepción de los términos expresados en esta licencia. Su no cumplimiento finaliza de forma automática los derechos del usuario bajo esta licencia.
 8. **No necesidad de aceptación**: no es obligatorio aceptar esta licencia para recibir o ejecutar una copia del código, pero de forma implícita, haciendo esto, el usuario la acepta.
 9. **Licencia automática de versiones derivadas**: toda aquella versión modificada o copia que venga de un proyecto con esta licencia, la tendrá aplicada de forma automática.
+
+Una vez se ha generado una liberación, procederemos a desplegar una versión estable del sistema en Heroku. Para ello procederemos a identificarnos en el sistema gracias al comando `heroku login -i` y crearemos una nueva aplicación con `heroku create “app name”`, en el caso de que no exista una aplicación con anterioridad. Estando dentro de nuestro repositorio Git desde la consola, ejecutaremos el comando `heroku git:remote -a “app name”`, lo que añadirá un nuevo remote para nuestra app y realizar los cambios correspondientes en la configuración en nuestro repositorio. Solo queda, ejecutar el comando git `push heroku master`, lo que cargará el sistema que se encuentra en nuestra rama master a la app que acabamos de crear o ya existente.
+En el caso de desplegar la app por primera vez, se deberá ejecutar el comando:
+
+`heroku run  -a YOUR APP NAME "sh -c 'cd decide && python manage.py createsuperuser'"` para crear un super usuario en nuestro sistema. También, debemos realizar el siguiente comando: `heroku ps:scale web=1`, para que la aplicación funcione correctamente.
+
+Por otro lado, también debemos desplegar en Docker. Para ello solo debemos estar en la carpeta de Docker dentro de nuestro repositorio en la máquina virtual, y ejecutar el comando Docker-compose up, lo que creará los contenedores de Docker y lanzará nuestra aplicación. Esto funcionará correctamente gracias a los cambios realizados durante las prácticas de la asignatura, al igual que otros correspondientes al correcto despliegue de la aplicación en Heroku.
+
+Una vez hemos creado una liberación y desplegado correctamente la aplicación, procederemos a la entrega de los incrementos. Para ello se deben entregar los incrementos del proyecto a través del formulario que se muestra en este enlace [poner enlace del formulario].
+Además, la última versión del sistema debe encontrarse siempre disponible en el siguiente [enlace](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion), así como el sistema desplegado en este [poner enlace] y toda la documentación en la wiki del repositorio de GitHub en el siguiente [enlace](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion/wiki/Documento-del-proyecto).
+
+Antes de realizar la entrega, todos los miembros del grupo deberán hacer una revisión exhaustiva del correcto funcionamiento del sistema, tanto en local como en remoto, así como de la documentación del proyecto, en busca de imperfecciones o posibles mejoras. En el caso de detectar errores, se deberán corregir con la mayor brevedad posible dentro del plazo establecido, es decir, antes del 18 de Enero de 2021 a las 09:59:59.
+Entendemos que la modificación posterior a esta fecha del código del sistema, como de la documentación escrita se considerará el proyecto como no presentado por defecto, lo que conlleva al demérito del mismo.
+
+## **11. Ejercicio de propuesta de cambio**
+se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
+
+## **12. Conclusiones y trabajo futuro**
+se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
