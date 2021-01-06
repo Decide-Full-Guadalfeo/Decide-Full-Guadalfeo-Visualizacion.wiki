@@ -173,7 +173,7 @@ A la hora de crear una rama en el repositorio propio del subsistema “Decide-Fu
 **Plantilla de nombramiento de ramas: Task-XX-“Nombre”**
 * El usuario debe crear la nueva rama a partir de la ya existente “develop”. No se permite la creación a partir de la rama master, releases o de otra rama correspondiente a alguna tarea ya designada.
 
-**Insertar imagen de nombres de ramas**
+![Nombramiento de ramas](https://mega.nz/file/BShw0RpI#gKiPqy9j1RcEtBZWR7FQWasKSDPDrZLu_JBLQQAdWCU)
 
 Una vez se ha completado la tarea designada en la rama correspondiente, el usuario deberá realizar un “pull” desde develop hacia la rama de la tarea y posteriormente se hará el “commit”. El “pull” se realizará para evitar posibles fallos a la hora de subir cambios o mergear posteriormente. La plantilla comprendida para esta acción es la siguiente:
 
@@ -187,12 +187,12 @@ Una vez se ha completado la tarea designada en la rama correspondiente, el usuar
 > * Estilo: Mejoras visuales en las vistas realizadas o ya existentes.
 > * Funcionalidad: Toda tarea que suponga un incremento y no se encuentre reflejada en uno de los tipos mencionados anteriormente.
 
-**Insertar imagen de commits ya hechos**
+![Commits](https://mega.nz/file/ZbgCUDbY#BlpApEfMgTS-kscee_ca2xtnyq6f0FUNQlubR31Fbrs)
 
 Para terminar el proceso, al realizar el “commit”, los cambios se verán reflejados en la rama correspondiente a la tarea, pero no en develop, por lo que deberemos realizar un “merge”. Para poder “mergear” la persona que desee realizar la acción, deberá informar al resto de miembros sobre ello y, al menos un componente del grupo, tendrá que supervisarle para evitar posibles errores.
 Una vez se encuentren ambos o varios miembros en llamada, se realizará un “Pull-Request” y se “mergeará” la rama de la tarea en la develop, dejando el texto especificado en el “commit” como el texto que se mostrará posteriormente al entrar en la rama develop, mostrando así una visión general de todos los cambios realizados y quiénes se han encargado de los mismos. 
 
-**Insertar imagen de la vista general de master con los commits hechos**
+![Develop con commits](https://mega.nz/file/YH5EVTCa#DHDneIzRJJl1CUtPebNwW7Po1BTgw4weQ2Qf2SB-GK4)
 
 Por otro lado, el proyecto general está compuesto por 4 subsistemas los cuales han formado una organización en GitHub con el nombre “Decide-Full-Guadalfeo.” Dentro de esta, se han creado 4 repositorios correspondientes a cada uno de los subsistemas elegidos y uno general donde se incluirán los cambios de todos los grupos y poder obtener aquellos recursos necesarios para algunos subsistemas que deben proporcionarlos otros.
 Los cambios que necesiten ir al repositorio general, deberán ser subidos por alguno de los representantes de un grupo y debe notificar el cambio realizado por medios de comunicación, como “Discord” o “WhatsApp”. Después de dicha notificación, los representantes del grupo deben realizar un “pull” a la rama “master” del repositorio individual del subsistema para obtener dichos cambios y mantener el repositorio lo más actualizado posible en todo momento.
@@ -206,7 +206,7 @@ Respecto a la gestión de nuestro subsistema, el equipo ha basado su flujo de tr
 * Ramas de tareas: Como se ha comentado con anterioridad, se deberá crear una rama por cada tarea que se vaya a realizar. Estas deben partir de la rama “Develop”, nunca desde “Master” o cualquier otra rama ya creada. El nombramiento de las mismas viene definida al principio del presente apartado. Tras la finalización de las mismas, se deberán incluir los cambios en “Develop” y borrar la rama previa correspondiente a la tarea.
 * Release: Rama destinada a la preparación y despliegue de los incrementos realizados a lo largo del “sprint”. Esta rama deberá obtener dichos cambios de “Master”, donde se habrán “mergeado” previamente desde “Develop”. Para cada “Release” que se realice, se deberá crear una “Release” dentro del mismo GitHub, siguiendo la política de versionado que describimos a continuación.
 
-**Insertar imagen de uso de gitflow**
+![GitFlow](https://mega.nz/file/gGw2GZLT#CAkKL0ektuftAvxiqu7p_ouryyh_jxkufxBTtFfgXvg)
 
 Para finalizar y referente a la política de versionado que se va a emplear, la siguiente nomenclatura, XX.YY.ZZ, se corresponde con la utilizada para las “releases” que surjan al finalizar cada sprint.  Estas siglas se corresponden con los siguientes conceptos:
 * XX: Se corresponde con cambios que afecten a funcionalidades completas del sistema.
