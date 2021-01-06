@@ -134,56 +134,52 @@ Para trabajar en Decide, hemos utilizado los lenguajes de programación acordes 
 
 ## **7. Gestión de incidencias (1.500 palabras aproximadamente)**
 
-Una incidencia externa será abierta una vez se detecte algún tipo de fallo en alguno de los subsistemas adyacentes al del propio Equipo de Desarrollo, esta puede deberse a fallos que afecten a la experiencia del usuario final, así como también existe la posibilidad de que el fallo afecte a otro Equipo de Desarrollo y su respectivo subsistema.
+En nuestro caso en particular, nosotros usamos Zenhub tanto para dar de alta como controlar todo lo relacionado con las tareas de incremento y las incidencias, es por ello por lo que a continuación definiremos las plantillas para ambas.
 
-La incidencia puede ser creada por cualquier Equipo de Desarrollo distinto al que trabaja en el subsistema que presenta alguna deficiencia, esta deberá contar con una descripción breve del problema, además de información básica como la fecha, la persona que ha detectado dicho fallo y el Equipo de Desarrollo al que pertenece, quienes son los afectados, etc.
+Primero procederemos a definir la plantilla para las tareas de incremento, las cuales pueden ser creadas por cualquier miembro del equipo de desarrollo siempre y cuando se rellenen los campos que en la plantilla básica vienen especificados, además de dar previo aviso de la creación de la misma al equipo de desarrollo usando otros medios de comunicación como pueden ser "Discord" o "Whatsapp". Dicha plantilla contendrá los siguientes campos:
 
-La plantilla que será usada para gestionar estas incidencias externas deberá contar con los siguientes datos:
+* Título: El nombre que se le dará a la tarea. Deberá ser breve y contar con la suficiente información para que no se complique el reconocer la finalidad de dicha tarea. Usará una nomenclatura como lo siguiente (Task-XXX: Título) donde las "X" indican el número de tarea que registra automáticamente la herramienta "Zenhub".
+* Descripción: Uno o dos párrafos de texto breve que complementen al título. Su finalidad es la de aclarar con un mayor grado de exactitud lo mencionado en el título, aportando así una información extra necesaria para aquel miembro que vaya a realizar la tarea.
+* Fecha: La fecha en la que ha sido abierta la tarea, siguiendo el siguiente formato ‘dd/mm/yyyy’.
+* Prioridad: Indica la importancia de solventar dicha tarea. Si esta tiene relación con muchos otros módulos y por tanto se vuelve bloqueante para el resto de tareas y puede categorizarse como prioridad alta, mientras que cuanto menor sea la dependencia y menor importancia tenga, menor será su prioridad.
+* Miembro del equipo que realizará la tarea: Se nombrará a aquella persona que realizará la misma, para así poder contactar directamente con dicho miembro y así obtener más información sobre como llevó a cabo el desarrollo de la tarea en cuestión.
+* Etiqueta: Se indicará a que tipo pertenece la tarea con fin de clasificarlas y poder localizarla con mayor facilidad. Estas etiquetas pueden ser:
+> * Documentación: Se hará uso de esta etiqueta siempre y cuando la tarea conlleve completar partes de la documentación existente en la Wiki del proyecto.
+> * Pruebas: Se hará uso de esta etiqueta siempre y cuando la tarea trate del desarrollo de pruebas para validar y verificar el sistema y sus incrementos funcionales.
+> * Prioridad (Alta,Media,Baja): Se hará uso de estas etiquetas en todas las tareas, variará la etiqueta según el nivel de importancia y dependencias que tenga dicha tarea.
+> * Épica: Se hará uso de esta etiqueta en caso de que la tarea esté conformada por un grupo de subtareas más pequeñas.
 
-* Título: El nombre que se le dará a la tarea. Deberá ser breve y contar con la suficiente información para que no se complique el reconocer la finalidad de dicha tarea.
-* Descripción: Uno o dos párrafos de texto que complementen al título. Su finalidad es la de aclarar con un mayor grado de exactitud lo mencionado en el título con todas las acciones que han sido realizadas para la corrección de la deficiencia.
-* Fecha: La fecha en la que ha sido realizada la corrección del error en formato ‘dd/mm/yyyy’.
-* Prioridad: Indica la importancia de solventar dicha deficiencia. Si esta tiene relación con muchos otros módulos (en el caso del código, dependencias; en caso de documentación, referencias), la existencia de esta deficiencia puedo generar mayor peligro por lo que la prioridad para su corrección será por ende más alta.
-* Equipo de Desarrollo que registra la incidencia: Se nombrará al Equipo de Desarrollo que notifica su detección al Equipo correspondiente, con el fin de poner en conocimiento sobre el problema.
-* Que subsistema se ve afectado por la incidencia: El módulo del sistema que se ve afectado por el error.
-* Encargado: Se nombrará a la persona que ha solventado la deficiencia. Sera su responsabilidad que dicha haya sido solventada o no, sin provocar otros fallos. La asignación le corresponderá al Equipo de Desarrollo encargado de solucionar el error.
+![TareaDetailed](https://github.com/reyblacua/PruebaEgc/blob/main/TareaDetailed.png)
+
+Una incidencia será abierta una vez se detecte algún tipo de fallo en alguno de los subsistemas tanto propio como adyacentes al del propio equipo de desarrollo, esta puede deberse a fallos que afecten a la experiencia del usuario final, así como también existe la posibilidad de que el fallo afecte a algún equipo de desarrollo y su respectivo subsistema.
+
+La incidencia solo puede ser creada por nuestro equipo de desarrollo en nuestro repositorio exclusivo de "Zenhub", dicha deberá contar entre otras cosas con una descripción breve del problema, además de información básica como la fecha, la persona o equipo de desarrollo que ha detectado dicha incidencia y quienes son los afectados.
+
+La plantilla que será usada para gestionar estas incidencias deberá contar con los siguientes datos:
+
+* Título: El nombre que se le dará a la tarea. Deberá ser breve y contar con la suficiente información para que no se complique el reconocer la finalidad de dicha tarea. Usará una nomenclatura como lo siguiente (Task-XXX: Título) donde las "X" indican el número de incidencia que registra automáticamente la herramienta "Zenhub".
+* Descripción: Uno o dos párrafos de texto breve que complementen al título. Su finalidad es la de aclarar con un mayor grado de exactitud lo mencionado en el título, aportando así una información extra necesaria para aquel miembro que vaya a solventar la incidencia o desee obtener más detalles sobre la misma.
+* Fecha: La fecha en la que ha sido abierta la incidencia, siguiendo el siguiente formato ‘dd/mm/yyyy’.
+* Prioridad: Indica la importancia de solventar dicha incidencia. Si esta tiene relación con muchos otros módulos (en el caso del código, dependencias; en caso de documentación, referencias), la existencia de dicha puedo generar mayor peligro por lo que la prioridad para su corrección será por ende más alta.
+* Miembro o equipo de desarrollo que registra la incidencia: Se nombrará el miembro o el equipo de desarrollo que ha registrado la incidencia dentro de la herramienta "Zenhub", con el fin de poner en conocimiento sobre el problema que presenta el sistema.
+* Que subsistema se ve afectado por la incidencia (Opcional): El módulo del sistema que se ve afectado por el error.
+* Equipo de desarrollo encargado de resolver la incidencia (Opcional): Se nombrará a la persona que ha solventado la incidencia. Sera su responsabilidad que dicha haya sido solventada o no, sin provocar otros fallos. La asignación le corresponderá al equipo de desarrollo encargado de solucionar el error.
 * Etiqueta: Se indicará a que tipo pertenece la incidencia con fin de clasificarlas y poder localizarla con mayor facilidad. Estas etiquetas pueden ser:
 > * Deficiencia: Si la incidencia es producida por algún elemento importante del código que cause su mal funcionamiento en el sistema o dejándolo imperfecto.
 > * Interna: Si la incidencia es registrada por un miembro del Equipo de Desarrollo encargado del subsistema que presenta errores, y además no afecta al resto de subsistemas de manera directa.
 > * Externa: Si la incidencia es registrada por un miembro de un Equipo de Desarrollo ajeno al subsistema que presenta errores, y además estos afectan al resto de subsistemas de forma directa.
 * Detonante: Donde se indicará exhaustivamente cada uno de los pasos y acciones a seguir para obtener dicho error.
 * Resultado esperado: Se explicará en un número limitado de líneas lo que esperamos que el sistema nos devuelva de haber seguido los pasos mencionados en el detonante.
+* Posibles soluciones (Opcional): Se explicará en unas breves líneas, alguna posible solución para la incidencia registrada en el sistema, de manera que se facilite la compresión y complejidad del problema para el resto de miembros del equipo de desarrollo.
 * Apuntes adicionales: Fragmentos de texto opcionales donde se podrá añadir información adicional sobre la incidencia en cuestión. No es de uso obligatorio, pero es el encargado de corregir dicha deficiencia el que decidirá si agregar o no información que el vea relevante aportar, tales como el tipo de arreglo que solucionó el contratiempo o por qué razón escogió ese de entre otras posibles opciones.
 
 Finalmente se realizaría el ‘’commit’’ con la solución aplicada para dicho error y que posteriormente el resto del Equipo de Desarrollo pueda ver que ya se ha solventado y como. También será útil para comprender fácilmente el problema en si sin haberle dedicado un exhaustivo estudio a esta puesto que solo se necesitará de una lectura de todo para su comprensión. 
 
-Cabe mencionar que en nuestro caso específico, las incidencias serán dadas de altas en el repositorio de nuestro propio subsistema (subsistema afectado), de manera que se notificará al Equipo encargado de resolver el error mediante otras vías como pueden ser Discord, Whatsapp, llamadas de teléfono, etc.
+Cabe mencionar que, en nuestro caso específico, las incidencias serán dadas de altas en el repositorio de nuestro propio subsistema (subsistema afectado), de manera que se notificará al Equipo encargado de resolver el error mediante otras vías como pueden ser "Discord", "Whatsapp", llamadas de teléfono, etc.
 
-**Insertar imagen de Incidencia Externa**
+![IncidenciaInternaDetailed](https://github.com/reyblacua/PruebaEgc/blob/main/IncidenciaInternaDetailed.png)
 
-Una incidencia interna será abierta una vez se haya detectado alguna posible imperfección dentro del sistema realizado propiamente por el equipo de desarrollo encargado de ese modulo que arruine la experiencia del usuario. Tras esto, la persona notificará la existencia de una deficiencia con una breve descripción para saber localizarlo. El equipo de desarrollo generara una nueva tarea de corrección del error que posteriormente se asignara un encargado. Este encargado utilizará la información que se facilitó e intentará solventar la deficiencia. Una vez corregida y sin fallos se procederá a hacer ‘’commit’’ con todos los cambios realizados que solucionan el problema.
-
-La plantilla que será usada para gestionar estas incidencias internas deberá contar con los siguientes datos:
-
-* Título: El nombre que se le dará a la tarea. Deberá ser breve y contar con la suficiente información para que no se complique el reconocer la finalidad de dicha tarea.
-* Descripción: Uno o dos párrafos de texto que complementen al título. Su finalidad es la de aclarar con un mayor grado de exactitud lo mencionado en el título con todas las acciones que han sido realizadas para la corrección de la deficiencia.
-* Fecha: La fecha en la que ha sido realizada la corrección del error en formato ‘dd/mm/yyyy’.
-* Prioridad: Indica la importancia de solventar dicha deficiencia. Si esta tiene relación con muchos otros módulos (en el caso del código, dependencias; en caso de documentación, referencias), la existencia de esta deficiencia puedo generar mayor peligro por lo que la prioridad para su corrección será por ende más alta.
-* Quien registra la incidencia: Se nombrará a la persona que notifique su detección al equipo de desarrollo, con el fin de poner en conocimiento sobre el problema.
-* Encargado: Se nombrará a la persona que ha solventado la deficiencia. Sera su responsabilidad que dicha haya sido solventada o no, sin provocar otros fallos.
-* Etiqueta: Se indicará a que tipo pertenece la incidencia con fin de clasificarlas y poder localizarla con mayor facilidad. Estas etiquetas pueden ser:
-> * Deficiencia: Si la incidencia es producida por algún elemento importante del código que cause su mal funcionamiento en el sistema o dejándolo imperfecto.
-> * Interna: Si la incidencia es registrada por un miembro del Equipo de Desarrollo encargado del subsistema que presenta errores, y además no afecta al resto de subsistemas de manera directa.
-> * Externa: Si la incidencia es registrada por un miembro de un Equipo de Desarrollo ajeno al subsistema que presenta errores, y además estos afectan al resto de subsistemas de forma directa.
-* Detonante: Donde se indicará exhaustivamente cada uno de los pasos y acciones a seguir para obtener dicho error.
-* Resultado esperado: Se explicará en un número limitado de líneas lo que esperamos que el sistema nos devuelva de haber seguido los pasos mencionados en el detonante.
-* Apuntes adicionales: Fragmentos de texto opcionales donde se podrá añadir información adicional sobre la incidencia en cuestión. No es de uso obligatorio, pero es el encargado de corregir dicha deficiencia el que decidirá si agregar o no información que el vea relevante aportar, tales como el tipo de arreglo que solucionó el contratiempo o por qué razón escogió ese de entre otras posibles opciones.
-
-Finalmente se realizaría el ‘’commit’’ con la solución aplicada para dicho error y que posteriormente el resto del Equipo de Desarrollo pueda ver que ya se ha solventado y como. También será útil para comprender fácilmente el problema en si sin haberle dedicado un exhaustivo estudio a esta puesto que solo se necesitará de una lectura de todo para su comprensión.
-
-**Insertar imagen de Incidencia Interna**
-
-Un posible ejemplo de esta situación sería una empresa software que en uno de sus proyectos recién desplegados se les ha escapado un error de funcionalidad o imperfección en el sistema como podría ser un botón que no redirecciona a donde debería. El encargado de mantener ese módulo del sistema lo detecta e inmediatamente procede a comunicárselo al Equipo de Desarrollo de cualquier forma (pueda ser por correo electrónico o por un apartado que gestione incidencias) posible. Al llegar la notificación a manos del equipo responsable, ellos generarán una tarea de corrección de dicha deficiencia en la funcionalidad de dicho hiperenlace. A esta nueva tarea se le asignará un encargado responsable de solventarla. Una vez solucionada la imperfección, el encargado subirá los cambios al sistema y en el ‘’commit’’ proporcionará toda la información que facilité la comprensión del problema, así como la solución escogida por el responsable. Una vez el sistema es actualizado y desplegado, con la imperfección ya corregida, se permanece a la espera de notificaciones de otro tipo de incidencias por parte de los usuarios.
+![IncidenciaExternaDetailed](https://github.com/reyblacua/PruebaEgc/blob/main/IncidenciaExternaDetailed.png)
 
 
 ## **8. Gestión del código fuente (1.500 palabras aproximadamente)**
