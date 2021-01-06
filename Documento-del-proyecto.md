@@ -37,12 +37,12 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 |Miembro del equipo  | 	Horas  | Commits | LoC | Test  | Issues	| Incremento       |
 | ------------------ | ------- |-------- | --- | ----- | ------ | ---------------  |
-|Blasco Cuadrado, Reyes| HH      |XX       |YY   |ZZ     |II      |Descripción breve |
-|Cardenal Gamito, Pablo| HH      |XX       |YY   |ZZ     |II	|Descripción breve |
-|Cornac Fisas, José María| HH      |XX	 |YY   |ZZ     |II	|Descripción breve |
-|Pradas Fernández, Vanessa| HH      |XX	 |YY   |ZZ     |II	|Descripción breve |
-|Salado Asenjo, José| HH      |XX	 |YY   |ZZ     |II	|Descripción breve |
-|Sola Espinosa, Fernando Luis| HH      |XX	 |YY   |ZZ     |II	|Descripción breve |
+|Blasco Cuadrado, Reyes| HH      |XX       |YY   |ZZ     |II      |Implementación de Bot en Telegram, Exportar resultados a PDF, Generación de gráficas, Documentación|
+|Cardenal Gamito, Pablo| HH      |XX       |YY   |ZZ     |II	|Generación de gráficas, Documentación|
+|Cornac Fisas, José María| HH      |XX	 |YY   |ZZ     |II	|CSS+ HTML base + webresponsive + Modo nocturno, Exportar resultados a Excel, Documentación|
+|Pradas Fernández, Vanessa| HH      |XX	 |YY   |ZZ     |II	|Generación de gráficas, Documentación|
+|Salado Asenjo, José| HH      |XX	 |YY   |ZZ     |II	|CSS+ HTML base + webresponsive + Modo nocturno, Creación de vistas About Us y Contact Us, Documentación|
+|Sola Espinosa, Fernando Luis| HH      |XX	 |YY   |ZZ     |II	|Resultados y estadísticas, Documentación|
 |TOTAL               |tHH      |tXX      |tYY  |tZZ    |tII     |Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
