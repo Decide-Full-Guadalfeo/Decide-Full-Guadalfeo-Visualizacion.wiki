@@ -88,6 +88,26 @@ Travis: Una vez se haya hecho el merge a develop, gracias a la herramienta Travi
 ## **6. Entorno de desarrollo (800 palabras aproximadamente)**
 A la hora de crear código fuente, muchas veces necesitamos un buen editor para escribir nuestro código, un compilador a mano o interprete según corresponda a nuestro lenguaje de programación y una conexión a su base de datos fácil y rápida si es que utilizamos.
 
+Cuatro de los miembros hemos utilizado una máquina virtual con el sistema Ubuntu 20.4 Server desplegada en VirtualBox y un cliente SSH llamado PuTTY, con una carpeta compartida entre el sistema anfitrión y la maquina virtual. En cuanto al otro miembro, éste cuenta con una partición con el sistema Ubuntu 20.04.
+
+Primero se explicará lo necesario para preparar el entorno de desarrollo en una máquina virtual.
+
+Preparación del entorno
+
+En primer lugar se necesita instalar una versión actualizada del programa VirtualBox, el cual se puede obtener en el siguiente enlace: https://www.virtualbox.org/wiki/Downloads
+
+Lo siguiente sera instalar el sistema operativo antes mencionado, Ubuntu 20.04 Server,cuyo enlace es: https://ubuntu.com/download/server
+
+Una vez instalada y desplegada la máquina se instalará un cliente SSH, en este caso se utilizará PuTTY el cual se podrá obtener aquí: https://www.putty.org/. Ya instalado el programa antes de arrancarlo debemos configurar una apertura entre la máquina virtual y la anfitriona, para ello abriremos la configuración de puertos de la máquina virtual y colocaremos lo siguiente:
+
+Para el SSH se indica el puerto 22 en la máquina y el 2223 en el anfitrión. Para el despliegue de la aplicación decide se empleará el puerto 8000 en ambos sistemas.
+
+A parte de estas configuraciones en la máquina virtual se deberá configurar en PuTTY lo siguiente:
+
+Host: localhost Port: 2223
+
+Ya conectado se nos pedirá el usuario y contraseña de nuestro sistema, una vez aceptada está listo para utilizarse.
+
 Muchas veces necesitamos escoger para nuestro lenguaje un Entorno de Desarrollo Integrado (IDE).
 
 Un entorno de desarrollo integrado o en inglés Integrated Development Environment (IDE) es un programa compuesto por un conjunto de herramientas para un programador.   Los IDEs proveen un marco de trabajo amigable para la mayoría de los lenguajes de programación. En algunos lenguajes, un IDE puede funcionar como un sistema en tiempo de ejecución, en donde se permite utilizar el lenguaje de programación en forma interactiva, sin necesidad de trabajo orientado a archivos de texto.
