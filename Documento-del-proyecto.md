@@ -110,11 +110,11 @@ Ya conectado se nos pedirá el usuario y contraseña de nuestro sistema, una vez
 
 Muchas veces necesitamos escoger para nuestro lenguaje un Entorno de Desarrollo Integrado (IDE).
 
-Un entorno de desarrollo integrado o en inglés Integrated Development Environment (IDE) es un programa compuesto por un conjunto de herramientas para un programador.   Los IDEs proveen un marco de trabajo amigable para la mayoría de los lenguajes de programación. En algunos lenguajes, un IDE puede funcionar como un sistema en tiempo de ejecución, en donde se permite utilizar el lenguaje de programación en forma interactiva, sin necesidad de trabajo orientado a archivos de texto.
+Un entorno de desarrollo integrado o en inglés Integrated Development Environment (IDE) es un programa compuesto por un conjunto de herramientas para un programador.   Los IDEs proveen un marco de trabajo amigable para la mayoría de los lenguajes de programación. En algunos lenguajes, un IDE puede funcionar como un sistema en tiempo de ejecución, en donde se permite utilizar el lenguaje de programación en forma interactiva, sin necesidad del trabajo orientado a archivos de texto.
 
 En Decide-visualización, hemos dedicado un breve espacio de tiempo a dedicir cuál entorno de desarrollo íbamos a utilizar. Esto es debido a que preferimos utilizar entre todos uno mismo, por si se producía cualquier tipo de problema, saber resolverlo, además de poder usar pluggins que nos ayuden a todos.
 
-Teniamos una opción clara, Visual Studio Code, la cual todos ya conociamos y habímos usado antes. No solo su familiaridad nos daba una ventaja si noq ue haciendo un estudio de otros posibles IDEs vimos que Visual Studio era la que, de forma gratuita, poseí al amayor cantidad de pluggins y las mayores facilidades para usar github.
+Teníamos una opción clara, Visual Studio Code, la cual todos ya conociamos y habímos usado antes. No solo su familiaridad nos daba una ventaja si noq ue haciendo un estudio de otros posibles IDEs vimos que Visual Studio era la que, de forma gratuita, poseí al amayor cantidad de pluggins y las mayores facilidades para usar github.
 
 Visual Studio es un editor de código fuente desarrollado por Microsoft para Windows, Linux y macOS. Este es bastante famoso en nuestro entorno y se usa muchas veces para desarrollar código tanto en el entorno profesional como el nuestro propio en la escuela de informática. Además Visual Studio posee una gran comunidad que no para de incorporar diariamente pluggins que ayudan al desarrollador a programar de la forma mas cómoda.
 
