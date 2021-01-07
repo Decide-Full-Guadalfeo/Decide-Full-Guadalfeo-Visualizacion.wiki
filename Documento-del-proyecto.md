@@ -146,6 +146,7 @@ Primero procederemos a definir la plantilla para las tareas de incremento, las c
 * Etiqueta: Se indicará a que tipo pertenece la tarea con fin de clasificarlas y poder localizarla con mayor facilidad. Estas etiquetas pueden ser:
 > * Documentación: Se hará uso de esta etiqueta siempre y cuando la tarea conlleve completar partes de la documentación existente en la Wiki del proyecto.
 > * Pruebas: Se hará uso de esta etiqueta siempre y cuando la tarea trate del desarrollo de pruebas para validar y verificar el sistema y sus incrementos funcionales.
+> * Por defecto se entiende que si la tarea no contiene ninguna de las dos anteriores etiquetas, dicha será entendida como una tarea de desarrollo de funcionalidad.
 > * Prioridad (Alta,Media,Baja): Se hará uso de estas etiquetas en todas las tareas, variará la etiqueta según el nivel de importancia y dependencias que tenga dicha tarea.
 > * Épica: Se hará uso de esta etiqueta en caso de que la tarea esté conformada por un grupo de subtareas más pequeñas.
 
@@ -180,6 +181,8 @@ Cabe mencionar que, en nuestro caso específico, las incidencias serán dadas de
 ![IncidenciaInternaDetailed](https://github.com/reyblacua/PruebaEgc/blob/main/IncidenciaInternaDetailed.png)
 
 ![IncidenciaExternaDetailed](https://github.com/reyblacua/PruebaEgc/blob/main/IncidenciaExternaDetailed.png)
+
+En cuanto a los distintos estados por los que pasan las tareas e incidencias, estos vienen definidos por defecto en el tablero de la herramienta "Zenhub". Cada vez que se crea alguna de las ya mencionadas anteriormente estas se colocarán automaticamente en la "pool" de "New Issues"(Nuevas tareas), después procederemos a moverlas manualmente hasta la "pool" de "Product Backlog" donde permanecerán hasta que se identifique el "Milestone" al que pertenecen, si estas corresponde al "Milestone" actual, serán desplazadas a la "pool" de "Sprint Backlog" en la cuál esperaran a ser movidas a "In Progress" en cuanto se haya empezado a realizar lo estipulados en ellas. Por último pero no por ello menos importante, cuando tanto la tarea como la incidencia hayan sido terminadas, se moverán "Done" donde el resto de compañeros comprobarán que cumplen con todo lo estipulado en el concepto de hecho, para finalmente darlas por cerradas en la "pool" de "Closed".
 
 
 ## **8. Gestión del código fuente (1.500 palabras aproximadamente)**
