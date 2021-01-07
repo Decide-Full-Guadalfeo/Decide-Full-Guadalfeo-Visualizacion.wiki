@@ -134,7 +134,7 @@ Para trabajar en Decide, hemos utilizado los lenguajes de programación acordes 
 
 ## **7. Gestión de incidencias (1.500 palabras aproximadamente)**
 
-En nuestro caso en particular, nosotros usamos Zenhub tanto para dar de alta como controlar todo lo relacionado con las tareas de incremento y las incidencias, es por ello por lo que a continuación definiremos las plantillas para ambas.
+Para la gestión de todo lo relacionado con las tareas de incremento y las incidencias hacemos uso de la herramienta "Zenhub", asociada al propio repositorio de "GitHub", y lo hacemos en base a unas plantillas definidas para cada una de ellas.
 
 Primero procederemos a definir la plantilla para las tareas de incremento, las cuales pueden ser creadas por cualquier miembro del equipo de desarrollo siempre y cuando se rellenen los campos que en la plantilla básica vienen especificados, además de dar previo aviso de la creación de la misma al equipo de desarrollo usando otros medios de comunicación como pueden ser "Discord" o "Whatsapp". Dicha plantilla contendrá los siguientes campos:
 
@@ -152,11 +152,9 @@ Primero procederemos a definir la plantilla para las tareas de incremento, las c
 
 ![TareaDetailed](https://github.com/reyblacua/PruebaEgc/blob/main/TareaDetailed.png)
 
-Una incidencia será abierta una vez se detecte algún tipo de fallo en alguno de los subsistemas tanto propio como adyacentes al del propio equipo de desarrollo, esta puede deberse a fallos que afecten a la experiencia del usuario final, así como también existe la posibilidad de que el fallo afecte a algún equipo de desarrollo y su respectivo subsistema.
+Una incidencia será abierta una vez se detecte algún tipo de fallo, mejora realizable o asunto que deba ser atendido en alguno de los subsistemas tanto propio como adyacentes al del propio equipo de desarrollo, esta puede deberse a fallos que afecten a la experiencia del usuario final, así como también existe la posibilidad de que el fallo afecte a algún equipo de desarrollo y su respectivo subsistema.
 
-La incidencia solo puede ser creada por nuestro equipo de desarrollo en nuestro repositorio exclusivo de "Zenhub", dicha deberá contar entre otras cosas con una descripción breve del problema, además de información básica como la fecha, la persona o equipo de desarrollo que ha detectado dicha incidencia y quienes son los afectados.
-
-La plantilla que será usada para gestionar estas incidencias deberá contar con los siguientes datos:
+La incidencia solo puede ser creada por nuestro equipo de desarrollo en nuestro repositorio exclusivo de "Zenhub" y deberá contar entre otras cosas con una descripción breve del problema, además de información básica como la fecha, la persona o equipo de desarrollo que ha detectado dicha incidencia y quienes son los afectados. La plantilla que será usada para gestionar estas incidencias deberá contar con los siguientes datos:
 
 * Título: El nombre que se le dará a la tarea. Deberá ser breve y contar con la suficiente información para que no se complique el reconocer la finalidad de dicha tarea. Usará una nomenclatura como lo siguiente (Task-XXX: Título) donde las "X" indican el número de incidencia que registra automáticamente la herramienta "Zenhub".
 * Descripción: Uno o dos párrafos de texto breve que complementen al título. Su finalidad es la de aclarar con un mayor grado de exactitud lo mencionado en el título, aportando así una información extra necesaria para aquel miembro que vaya a solventar la incidencia o desee obtener más detalles sobre la misma.
@@ -174,9 +172,9 @@ La plantilla que será usada para gestionar estas incidencias deberá contar con
 * Posibles soluciones (Opcional): Se explicará en unas breves líneas, alguna posible solución para la incidencia registrada en el sistema, de manera que se facilite la compresión y complejidad del problema para el resto de miembros del equipo de desarrollo.
 * Apuntes adicionales: Fragmentos de texto opcionales donde se podrá añadir información adicional sobre la incidencia en cuestión. No es de uso obligatorio, pero es el encargado de corregir dicha deficiencia el que decidirá si agregar o no información que el vea relevante aportar, tales como el tipo de arreglo que solucionó el contratiempo o por qué razón escogió ese de entre otras posibles opciones.
 
-Finalmente se realizaría el ‘’commit’’ con la solución aplicada para dicho error y que posteriormente el resto del Equipo de Desarrollo pueda ver que ya se ha solventado y como. También será útil para comprender fácilmente el problema en si sin haberle dedicado un exhaustivo estudio a esta puesto que solo se necesitará de una lectura de todo para su comprensión. 
+Finalmente se realizaría el "commit" con la solución aplicada para dicho error y que posteriormente el resto del equipo de desarrollo pueda ver que ya se ha solventado y cómo. También será útil para comprender fácilmente el problema en si sin haberle dedicado un exhaustivo estudio a esta puesto que solo se necesitará de una lectura de todo para su comprensión.
 
-Cabe mencionar que, en nuestro caso específico, las incidencias serán dadas de altas en el repositorio de nuestro propio subsistema (subsistema afectado), de manera que se notificará al Equipo encargado de resolver el error mediante otras vías como pueden ser "Discord", "Whatsapp", llamadas de teléfono, etc.
+Cabe mencionar que, en nuestro caso específico, las incidencias serán dadas de altas en el repositorio de nuestro propio subsistema (subsistema afectado), de manera que se notificará al equipo encargado de resolver el error mediante otras vías como pueden ser "Discord", "Whatsapp" o llamadas de teléfono en el caso de que se trate de otro equipo del grupo.
 
 ![IncidenciaInternaDetailed](https://github.com/reyblacua/PruebaEgc/blob/main/IncidenciaInternaDetailed.png)
 
