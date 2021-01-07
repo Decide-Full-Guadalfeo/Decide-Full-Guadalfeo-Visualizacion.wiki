@@ -130,7 +130,7 @@ Es por ello, que el equipo empezó a utilizar Visual Studio Code como entorno de
     Finalmente, para abrir la carpeta que contiene el proyecto y empezar a trabajar, seguimos la siguiente ruta: File > Open Folder…
     Ya estamos utilzando el proyecto de Decide. Para nuestro módulo, visualización, nos centraremos en el archivo visualizer.html, que está en la siguiente ruta: decide > visualizer > templates > visualizer > visualizer.html
 
-Para trabajar en Decide, hemos utilizado los lenguajes de programación acordes a la visualización del proyecto, tales como HTML5, JavaScript, jQuery y Python. Para la exportación del pdf, hemos utilizado la librería de jsPDF. Luego, para la exportación de Excel, hemos utilizado un par de métodos hechos con Python. Para la creación de las gráficas de barras y de “queso”, hemos utilizado la librería de morris.js.
+Para trabajar en Decide, hemos utilizado los lenguajes de programación acordes a la visualización del proyecto, tales como HTML5, JavaScript, jQuery y Python. Para la exportación del pdf, hemos utilizado la librería de jsPDF. Luego, para la exportación de Excel, hemos utilizado un par de métodos hechos con Python. Para la creación de las gráficas de barras y de sectores hemos utilizado la librería de morris.js.
 
 ## **7. Gestión de incidencias (1.500 palabras aproximadamente)**
 
