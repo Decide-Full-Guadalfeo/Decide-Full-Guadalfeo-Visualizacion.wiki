@@ -29,10 +29,9 @@ En el proceso abstracto se define la norma de uso del proceso sin especificar na
 # **Apartados del documento**
 El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
 
-## **1. Resumen ejecutivo (800 palabras aproximadamente)**
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
+## **1. Resumen ejecutivo**
 
-## **2. Indicadores del proyecto**
+## **1.1. Indicadores del proyecto**
 (debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)
 
 |Miembro del equipo  | 	Horas  | Commits | LoC | Test  | Issues	| Incremento       |
@@ -52,7 +51,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * Test: solo contar los test realizados por el equipo nuevos
 * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
 * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
-## **3. Integración con otros equipos**
+
+## **1.2. Integración con otros equipos**
 Los equipos con los que nos hemos integrado son los siguientes:
 * [Decide-Full-Guadalfeo-Autentificación](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Autentificacion)
 * [Decide-Full-Guadalfeo-Cabina](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Cabina)
@@ -62,7 +62,7 @@ El motivo de la integración con estos equipos específicos es el conocimiento p
 
 La integración de los distintos subsistemas se realiza en un repositorio general dentro de la organización. Cada subsistema tiene una rama específica donde se han ido añadiendo cambios significativos. Una vez se ha concretado una fecha específica, los representantes de cada grupo se han reunido y, mediante "Pull-Request" han integrado el trabajo realizado en la rama develop para mitigar los posibles conflictos encontrados, y posteriormente en master.
 
-## **4. Descripción del sistema (1.500 palabras aproximadamente)**
+## **2. Descripción del sistema (1.500 palabras aproximadamente)**
 El presente proyecto, “Decide-Full-Guadalfeo” y, la parte que nos atañe, “visualización”, es un sistema de votaciones online orientado al mundo universitario, para facilitar las elecciones de delegados de los centros de enseñanza, los delegados de los distintos cursos de cada titulación y los candidatos a la delegación de alumnos. Se trata de un sistema de fin educativo y de aprendizaje, no nos hacemos responsables de su uso fuera de dicho ámbito. En primer lugar, se distinguirán dos tipos de votaciones que podrán generarse: por un lado, votaciones primarias dentro de candidaturas, es decir, dentro de cada suerte de “partido político educativo”, para la selección de su candidato a delegado de centro y de los distintos cursos y máster, dentro de un máximo de cuarenta personas; y, por otro lado, las votaciones de carácter general, donde participan todos los estudiantes convocados a las elecciones para que elijan a las personas que les representarán de entre los candidatos de las distintas candidaturas. Dentro de este último tipo de votación, los votantes deberán elegir a un delegado de centro, así como a los delegados de los distintos cursos y aquellos que conformarán la delegación de alumnos. Todo este proceso, tanto la concurrencia a las elecciones por parte de los candidatos, como la papeleta de votación de cada censado, estarán sujetos a una serie de restricciones que lo homogeneicen y normalicen.
 
 Esta problemática se resuelve a través del “framework” de desarrollo de aplicaciones web en lenguaje “Python”, “Django”, que sigue el modelo “MVC” o “modelo-vista-controlador”, pero con distinto nombre de los componentes, “modelo-plantilla-vista”, pero de similar planteamiento. Cada uno de ellos tiene un cometido concreto: el modelo define los datos que se almacenan, el “template” o plantilla es, esencialmente, la página “HTML” que verá el usuario, y tomará los datos enviados por el “view” o controlador, el cual se encarga de gestionar la interacción entre los datos solicitados y los que se envían. Aparte de esto, cabe destacar la arquitectura que ofrece el “framework”, basada en “aplicaciones”, que vienen a ser módulos o subsistemas que conforman el proyecto en su totalidad y pueden interactuar entre ellos, manteniendo un nivel de aislamiento e independencia bastante alto. Este planteamiento puede ser utilizado u obviado y desarrollar la aplicación en un único módulo, pero en “Decide” se decidió apostar por él y se implementaron distintos subsistemas que colaboran para ofrecer una experiencia completa. De esta forma, cada uno de ellos puede utilizar distintos lenguajes en su “frontend”, se abre la opción de distribuir la carga de trabajo en distintas máquinas y se facilita la tarea de implementar nueva funcionalidad.
@@ -93,7 +93,7 @@ Una vez dadas estas pinceladas sobre el sistema, pasamos a enumerar los incremen
 Por último, comentaremos la integración de nuestro módulo con el resto de subsistemas y las adaptaciones que han sido necesario realizar. Nuestro grupo se ha integrado con el resto de forma general, en cuanto a aspectos genéricos del proyecto y, sobre todo, con el equipo de “Decide-Full-Guadalfeo-Votación”, puesto que ellos han trabajado, entre otras cosas, en el proceso de recuento de los resultados, el cual es la fase previa del flujo de información en el sistema antes de mostrar los resultados. Entonces, en base a esto, se definió una “API” entre el módulo de “mixnet” o recuento y el módulo de “post-procesado”, de forma que el primero ofreciera los datos de la votación tal y como definimos, y nuestro equipo trabajó en la recogida de los datos en el módulo vecino “post-procesado”, para, tratarlos y generar información adicional como las estadísticas del proceso electoral, y enviarla, finalmente, junto al resto de información, al módulo de “visualización” para ser mostrada.
 
 
-## **5. Visión global del proceso de desarrollo (1.500 palabras aproximadamente)**
+## **3. Visión global del proceso de desarrollo (1.500 palabras aproximadamente)**
 A la hora de abordar el desarrollo del proyecto debemos diferenciar las diferentes fases que hemos seguido según el acuerdo de planificación que se elaboró de primera instancia. Para definir este proceso vamos a dividirlo en las diferentes etapas de las que se compone, explicando cada una de ellas y a su vez enlazándolas con la solución tecnológica utilizada para las mismas. 
 
 * Reuniones: Al comienzo del desarrollo del proyecto se plantean diferentes reuniones dónde se decidirán cuáles serán los incrementos que van a desarrollarse y la división de los mismos en tareas a ser asignadas a los diferentes miembros del equipo. Estas reuniones son de vital importancia, ya que todos los miembros deben asistir para ponerse de acuerdo en qué cosas serán posibles de realizar y cuáles no, dependiendo del tiempo y de los recursos disponibles. Estas reuniones se han llevado a cabo de forma virtual debido a la situación de pandemia actual, haciendo uso de dos herramientas de comunicación: Discord. Para más información de estas reuniones se puede consultar el Diario del equipo, situado en la wiki del repositorio, dónde podrán ver con mayor precisión las decisiones que se tomaron. Además a lo largo del desarrollo del proyecto se han hecho reuniones periódicas para asegurar el correcto desarrollo, asegurar la calidad del producto y que se cumplan con los plazos establecidos. 
@@ -113,7 +113,7 @@ Travis: Una vez se haya hecho el merge a develop, gracias a la herramienta Travi
 
  
 
-## **6. Entorno de desarrollo (800 palabras aproximadamente)**
+## **4. Entorno de desarrollo (800 palabras aproximadamente)**
 A la hora de crear código fuente, muchas veces necesitamos un buen editor para escribir nuestro código, un compilador a mano o interprete según corresponda a nuestro lenguaje de programación y una conexión a su base de datos fácil y rápida si es que utilizamos.
 
 Cuatro de los miembros hemos utilizado una máquina virtual con el sistema Ubuntu 20.4 Server desplegada en VirtualBox y un cliente SSH llamado PuTTY, con una carpeta compartida entre el sistema anfitrión y la maquina virtual. En cuanto al otro miembro, éste cuenta con una partición con el sistema Ubuntu 20.04.
@@ -160,7 +160,7 @@ Es por ello, que el equipo empezó a utilizar Visual Studio Code como entorno de
 
 Para trabajar en Decide, hemos utilizado los lenguajes de programación acordes a la visualización del proyecto, tales como HTML5, JavaScript, jQuery y Python. Para la exportación del pdf, hemos utilizado la librería de jsPDF. Luego, para la exportación de Excel, hemos utilizado un par de métodos hechos con Python. Para la creación de las gráficas de barras y de sectores hemos utilizado la librería de morris.js.
 
-## **7. Gestión de incidencias (1.500 palabras aproximadamente)**
+## **5. Gestión de incidencias (1.500 palabras aproximadamente)**
 
 Para la gestión de todo lo relacionado con las tareas de incremento y las incidencias hacemos uso de la herramienta "Zenhub", asociada al propio repositorio de "GitHub", y lo hacemos en base a unas plantillas definidas para cada una de ellas.
 
@@ -211,7 +211,7 @@ Cabe mencionar que, en nuestro caso específico, las incidencias serán dadas de
 En cuanto a los distintos estados por los que pasan las tareas e incidencias, estos vienen definidos por defecto en el tablero de la herramienta "Zenhub". Cada vez que se crea alguna de las ya mencionadas anteriormente estas se colocarán automaticamente en la "pool" de "New Issues"(Nuevas tareas), después procederemos a moverlas manualmente hasta la "pool" de "Product Backlog" donde permanecerán hasta que se identifique el "Milestone" al que pertenecen, si estas corresponde al "Milestone" actual, serán desplazadas a la "pool" de "Sprint Backlog" en la cuál esperaran a ser movidas a "In Progress" en cuanto se haya empezado a realizar lo estipulados en ellas. Por último, cuando tanto la tarea como la incidencia hayan sido terminadas se moverán "Done", donde el resto de compañeros comprobarán que cumplen con todo lo estipulado en el concepto de hecho, para cerrarlas en la "pool" de "Closed".
 
 
-## **8. Gestión del código fuente (1.500 palabras aproximadamente)**
+## **6. Gestión del código fuente (1.500 palabras aproximadamente)**
 A la hora de crear una rama en el repositorio propio del subsistema “Decide-Full-Guadalfeo-Visualización”, se deberán tener en cuenta las siguientes indicaciones:
 * El usuario que desea crear una rama deberá cerciorarse de la tarea que va a realizar en ese momento, y nombrar la misma como tal, es decir, si Pedro tiene que realizar la tarea “Task-024” entonces su rama para la realización de dicho incremento debe ser Task-024-Pedro, incluyendo su nombre en el nombramiento de la misma.
 
@@ -259,7 +259,7 @@ Para finalizar y referente a la política de versionado que se va a emplear, la 
 * ZZ: Correcciones de fallos, los conocidos “bugs” o cualquier cambio menor que no afecte a la puesta en producción del proyecto.
 
 
-## **9. Gestión de la construcción e integración continua**
+## **7. Gestión de la construcción e integración continua**
 El proceso de construcción, integración continua del software es aquel encargado de definir qué tareas y trabajos deben llevarse a cabo a lo largo del desarrollo de un producto software para ensamblar y unir sus distintos componentes, de forma que, compongan un todo funcional y cumpla las expectativas que se pusieron en él. En los siguientes párrafos detallaremos todos sus aspectos con detenimiento, pero, en primer lugar, debemos hacer una distinción entre la integración continua a nivel de grupo de trabajo, es decir, el grupo conformado por los cuatro equipos de “Decide-Full-Guadalfeo”, que será un proceso de integración del software desarrollado por varios equipos que cooperamos para entregar un sistema completo. Por otro lado, tenemos el proceso de integración continua que nos atañe a cada uno de los equipos de forma individual, concretamente, a nosotros, el desarrollo del módulo de “Visualización” del sistema “Decide”, de forma que se combine de forma correcta con el resto de ellos, comprobando esto, de forma periódica y con el mayor nivel de automatización posible.
 En primer lugar, trataremos el aspecto de la “construcción”, entendido como aquella transformación del código fuente implementado y sus partes a través de su compilación. En este proceso se distinguen tres aspectos remarcables:
 * **Gestión de dependencias**: es aquella tarea de controlar las librerías, módulos y tecnologías en que nuestro proyecto o código se basa. En organizaciones y empresas, habitualmente disponen de repositorios propios que se encargan de esta labor, conocidos como repositorios de artefactos. En ellos, también se alojan las distintas versiones ejecutables que se generan de nuestro código. En el caso de nuestro proyecto, carecemos de repositorio de artefactos, y no usamos ningún sistema de gestión de dependencias más allá de delegar esta tarea en un fichero de “requirements” que recoge aquellas dependencias “Python” que deben ser instaladas antes de utilizar el proyecto y son necesarias para su ejecución. Para ello, se utiliza la herramienta “pip”, provista por “Python”, que se trata de un sistema de gestión de paquetes software para dicho lenguaje [(PIP)](https://pypi.org/project/pip/). A través de él, podemos instalar todos los paquetes necesarios para correr “Decide”, y que se encuentran alojados en el repositorio remoto ["Python Package Index (PyPI)"](https://pypi.org/).
@@ -293,7 +293,7 @@ En primer lugar, tenemos los dispositivos de desarrollo de cada uno de los compo
 En cuanto al principio número cuatro, que indica la necesidad de que todos los miembros hagan “commit” al menos una vez al día, lo hemos adaptado a nuestras necesidades en el sentido de que cada miembro haga “commit” cada vez que trabaja y realiza un incremento funcional razonable, evitando así, una marea de cambios diaria que, en nuestras circunstancias, nos desbordaría. En cuanto a los principios seis y siete, que apuestan por “build” rápidos y cortos, y pruebas en un entorno de producción, debemos decir que realizamos lo que podemos con las herramientas que tenemos, es decir, los “build” son lo más sencillo y rápido que podemos, dentro de las limitaciones de plan de uso gratuito de “TravisCI”; y las pruebas se realizan ejecutando el propio “Django” y las herramientas que ofrece, en lo que pretendemos, sea lo más parecido a un entorno final de ejecución. En lo que concierne a los principios ocho y nueve, verdaderamente, todos los miembros del equipo tenemos total acceso tanto al código fuente, como a su posible ejecución. Por último, el punto diez, se ha resuelto mediante la automatización de los despliegues en “HerokuApp” de las nuevas versiones del sistema a través del propio “build” en “TravisCI”, de forma que cada vez que se lance una nueva versión o “release”, se construya y pruebe en dicha plataforma y se lance también en “Heroku”.
 
 
-## **10. Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)**
+## **8. Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)**
 Una vez se acerca la fecha de entrega del sprint y los incrementos se encuentran en la rama “Master”, podemos generar las liberaciones. Para ello, “mergearemos” los cambios en la rama “releases”, de donde crearemos la liberación gracias a la herramienta destinada para ello que nos ofrece GitHub.
 
 **Insetar imagen de donde crear la release**
@@ -341,8 +341,8 @@ Los entregables de documentación en cuestión serán tres:
 * Diario del equipo: Donde se verán archivadas, junto con los miembros que forman el equipo, las distintas actas de todas las reuniones que se han ido realizando a lo largo del proyecto, junto con las tareas realizadas en todo momento y las tareas planteadas hasta la próxima reunión.
 
 
-## **11. Ejercicio de propuesta de cambio**
+## **9. Ejercicio de propuesta de cambio**
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
-## **12. Conclusiones y trabajo futuro**
+## **10. Conclusiones y trabajo futuro**
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
