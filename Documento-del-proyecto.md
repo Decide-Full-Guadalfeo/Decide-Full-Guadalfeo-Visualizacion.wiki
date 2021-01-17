@@ -360,7 +360,7 @@ Una vez que ya tenemos el entorno de desarrollo y estamos en la rama indicada, e
 
 ![Comprobación de que el despliegue local ha sido un éxito.](https://github.com/reyblacua/PruebaEgc/blob/main/DespliegueExitosoPropuestaDeCambio.PNG)
 
-Ahora que ya está todo el entorno montado podemos proceder a cambiar el código y visualizar los cambios en directo simplemente recargando la página web en la que tenemos cargada la dirección “localhost:8000/…”. Además, haremos un exhaustivo control del tiempo dedicado a cada tarea/incidencia haciendo uso de la herramienta online “Clockify”.
+Ahora que ya está todo el entorno montado, podemos proceder a cambiar el código y visualizar los cambios en directo simplemente recargando la página web en la que tenemos cargada la dirección “localhost:8000/…”. Además, haremos un exhaustivo control del tiempo dedicado a cada tarea/incidencia haciendo uso de la herramienta online “Clockify”.
 
 ![Página antes del cambio propuesto.](https://github.com/reyblacua/PruebaEgc/blob/main/AntesDelCambioPropuestaDeCambio.PNG)
 
@@ -382,7 +382,7 @@ Después de llevar a cabo con éxito la tarea/incidencia se deberá añadir al �
 
 ![Acción de "Merge" en el que se observa como pasa las comprobaciones automáticas pertinentes.](https://github.com/reyblacua/PruebaEgc/blob/main/MergePropuestaDeCambio.PNG)
 
-Todo este proceso también podría llevarse a cabo de manera alternativa haciendo uso de los comandos de “git” en la consola, para ello primero tendríamos que hacer “stage” de aquellos documentos que hayan sido modificados o añadidos, a continuación, bajarse los cambios desde el repositorio remoto haciendo “pull” y justo después realizar el “commit” con su variante que permite escribir un mensaje acompañando a dicha acción, tras esto, hacer “push” y por último “mergear” los cambios. Los comandos serían los siguientes:
+Todo este proceso también podría llevarse a cabo de manera alternativa haciendo uso de los comandos de “git” en la consola, para ello primero tendríamos que hacer “stage” de aquellos documentos que hayan sido modificados o añadidos. A continuación, deberíamos bajarnos los cambios desde el repositorio remoto haciendo “pull” y justo después realizar el “commit” con su variante que permite escribir un mensaje acompañando a dicha acción, tras esto, hacer “push” y por último “mergear” los cambios. Los comandos serían los siguientes:
 
 1.	“git add <file>”
 2.	“git commit -m ‘message’”
@@ -399,7 +399,7 @@ El último paso para poder terminar todo el proceso de manera satisfactoria ser�
 ## **10. Conclusiones y trabajo futuro**
 Tras el desarrollo y finalización de todas las actividades de los "Sprints", el grupo se ha reunido para revisar el trabajo llevado a cabo con el objetivo de extraer aquellos elementos de caracter positivo o negativo que, tras su realización, supongan una mejoría en el futuro. 
 
-Entre los aspectos positivos, encontramos el uso de una variedad de tecnologías como Heroku, Codacy, Travis CI, Django, PuTTy, Virtual Box y Visual Studio Code. Además, consideramos que la colaboración con tres grupos más ha sido un cambio nuevo que nos proporcionará nuevas habilidades, como mayor coordinación, comunicación entre muchas personas de forma ordenada y gestionada, organización entre todos los grupos, entre las más destacadas. Todas estas mejorías han sido posibles mediante el uso de herramientas de trabajo en equipo como GitHub, ZenHub, Clokify; que nos han permitido tener un repositorio grupal para gestionar las tareas y el tiempo.
+Entre los aspectos positivos, encontramos el uso de una variedad de tecnologías como "Heroku", "Codacy", "Travis CI", "Django", "PuTTy", "Virtual Box" y "Visual Studio Code". Además, consideramos que la colaboración con tres grupos más ha sido un cambio nuevo que nos proporcionará nuevas habilidades, como mayor coordinación, comunicación entre muchas personas de forma ordenada y gestionada, organización entre todos los grupos, entre las más destacadas. Todas estas mejorías han sido posibles mediante el uso de herramientas de trabajo en equipo como "GitHub", "ZenHub", "Clokify"; que nos han permitido tener un repositorio grupal para gestionar las tareas y el tiempo.
 
 Por otro lado, consideramos que los aspectos a mejorar son la gestión del trabajo, es decir, la medición individual de cada uno de su tiempo de modo que implemente una funcionalidad al día, en lugar de varias en unos días y ninguna en otros. Además, nos gustaría de cara al futuro llevar a cabo un mejor reparto de las tareas, haciendo un estudio y evaluación más exacto de los tiempos y la carga de trabajo que puedan requerir, así todo el mundo siempre tendrá una tarea asociada y, a su vez, listar las tareas con una estimación equivalente de trabajo, para que no haya tareas cuya carga sea mucho mayor que otras. 
 
