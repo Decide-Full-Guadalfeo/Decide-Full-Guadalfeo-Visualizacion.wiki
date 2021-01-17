@@ -8,8 +8,8 @@ El módulo presente, que se corresponde con la visualización del sistema de vot
 | ------------------ | ------- |-------- | --- | ----- | ------ | ---------------  |
 |Blasco Cuadrado, Reyes| HH      |25       |YY   |7     |7      |Implementación de Bot en Telegram, Exportar resultados a PDF, Generación de gráficas, Documentación|
 |Cardenal Gamito, Pablo| HH      |24       |YY   |11     |5	|Generación de gráficas, Documentación|
-|Cornac Fisas, José María| HH      |17	 |YY   |8     |4	|CSS+ HTML base + webresponsive + Modo nocturno, Exportar resultados a Excel, Documentación|
-|Pradas Fernández, Vanessa| HH      |24  |YY   |6     |4	|Generación de gráficas, Documentación|
+|Cornac Fisas, José María| HH      |17	 |YY   |8     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Exportar resultados a Excel, Documentación|
+|Pradas Fernández, Vanessa| HH      |24  |YY   |6     |5	|Generación de gráficas, Documentación|
 |Salado Asenjo, José| HH      |17	 |YY   |7     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Creación de vistas About Us y Contact Us, Documentación|
 |Sola Espinosa, Fernando Luis| HH      |33	 |XX   |7     |6	|Resultados y estadísticas, Documentación|
 |TOTAL               |tHH      |140      |txx  |46    |tII     |Descripción breve |
