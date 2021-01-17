@@ -6,13 +6,16 @@ El módulo presente, que se corresponde con la visualización del sistema de vot
 
 |Miembro del equipo  | 	Horas  | Commits | LoC | Test  | Issues	| Incremento       |
 | ------------------ | ------- |-------- | --- | ----- | ------ | ---------------  |
-|Blasco Cuadrado, Reyes| HH      |25       |YY   |7     |7      |Implementación de Bot en Telegram, Exportar resultados a PDF, Generación de gráficas, Documentación|
-|Cardenal Gamito, Pablo| HH      |24       |YY   |11     |5	|Generación de gráficas, Documentación|
+|Blasco Cuadrado, Reyes| HH      |25       |YY   |7     |7      |Implementación de Bot en Telegram, Exportar resultados a PDF, Soporte generación de gráficas, Documentación|
+|Cardenal Gamito, Pablo| HH      |24       |YY   |11     |5	|Generación de gráficas generales, Documentación|
 |Cornac Fisas, José María| HH      |17	 |YY   |8     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Exportar resultados a Excel, Documentación|
-|Pradas Fernández, Vanessa| HH      |24  |YY   |6     |5	|Generación de gráficas, Documentación|
+|Pradas Fernández, Vanessa| HH      |24  |YY   |6     |5	|Generación de gráficas primarias, Documentación|
 |Salado Asenjo, José| HH      |17	 |YY   |7     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Creación de vistas About Us y Contact Us, Documentación|
-|Sola Espinosa, Fernando Luis| HH      |33	 |XX   |7     |6	|Resultados y estadísticas, Documentación|
+|Sola Espinosa, Fernando Luis| HH      |33	 |XX   |7     |6	|Visualización de resultados y estadísticas, Cálculo de estadísitcas en Postprocesado Documentación|
 |TOTAL               |tHH      |140      |txx  |46    |33     |Descripción breve |
+
+Aclaraciones: 
+* El miembro Fernando Luis Sola Espinosa tiene de un número de "commits" más elevado debido a la modificación de ficheros como "README.md" o las integraciones de código con otros equipos. Esto justifica que el mencionado miembro posea u un mayor número de "commits".
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
