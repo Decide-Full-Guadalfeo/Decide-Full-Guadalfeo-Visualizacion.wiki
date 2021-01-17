@@ -398,3 +398,11 @@ El último paso para poder terminar todo el proceso de manera satisfactoria ser�
 
 ## **10. Conclusiones y trabajo futuro**
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+
+Tras el desarrollo y finalización de todas las actividades de los "Sprints", el grupo se ha reunido para revisar el trabajo llevado a cabo con el objetivo de extraer aquellos elementos de caracter positivo o negativo que, tras su realización, supongan una mejoría en el futuro. 
+
+Entre los aspectos positivos, encontramos el uso de tecnologías actuales como Heroku, Codacy, Travis, Django, PuTTy, Virtual Box y Visual Studio Code. Además, consideramos que la colaboración con tres grupos más ha sido un cambio nuevo que nos proporcionará nuevas habilidades, como mayor coordinación, comunicación entre muchas personas de forma ordenada y gestionada, organización entre todos los grupos, entre las más destacadas. Todas estas mejorías han sido posibles mediante el uso de herramientas de trabajo en equipo como GitHub, ZenHub, Clokify; que nos han permitido tener un repositorio grupal para gestionar las tareas y el tiempo.
+
+Por otro lado, consideramos que los aspectos a mejorar son la gestión del trabajo, es decir, la medición individual de cada uno de su tiempo de modo que implemente una funcionalidad al día, en lugar de varias en unos días y ninguna en otros. Además, nos gustaría de cara al futuro llevar a cabo un mejor reparto de las tareas, haciendo un estudio y evaluación más exacto de los tiempos y la carga de trabajo que puedan requerir, así todo el mundo siempre tendrá una tarea asociada y, a su vez, listar las tareas con una estimación equivalente de trabajo, para que no haya tareas cuya carga sea mucho mayor que otras. 
+
+Y por último, y para la mejora del producto resultante, nos gustaría implementar una funcionalidad que traduzca la página a otros idiomas, una mejora para el bot de Telegram que permita selecionar a qué chat se desea enviar el chat de la votación, y otro posible cambio trataría de realizar un nuevo diseño para darle una estética más agraciada a la página web.
