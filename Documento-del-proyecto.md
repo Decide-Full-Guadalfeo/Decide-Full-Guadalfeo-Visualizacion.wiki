@@ -6,13 +6,13 @@ El módulo presente, que se corresponde con la visualización del sistema de vot
 
 |Miembro del equipo  | 	Horas  | Commits | LoC | Test  | Issues	| Incremento       |
 | ------------------ | ------- |-------- | --- | ----- | ------ | ---------------  |
-|Blasco Cuadrado, Reyes| HH      |XX       |YY   |ZZ     |II      |Implementación de Bot en Telegram, Exportar resultados a PDF, Generación de gráficas, Documentación|
-|Cardenal Gamito, Pablo| HH      |XX       |YY   |ZZ     |II	|Generación de gráficas, Documentación|
-|Cornac Fisas, José María| HH      |XX	 |YY   |ZZ     |II	|CSS+ HTML base + webresponsive + Modo nocturno, Exportar resultados a Excel, Documentación|
-|Pradas Fernández, Vanessa| HH      |XX	 |YY   |ZZ     |II	|Generación de gráficas, Documentación|
-|Salado Asenjo, José| HH      |XX	 |YY   |ZZ     |II	|CSS+ HTML base + webresponsive + Modo nocturno, Creación de vistas About Us y Contact Us, Documentación|
-|Sola Espinosa, Fernando Luis| HH      |XX	 |YY   |ZZ     |II	|Resultados y estadísticas, Documentación|
-|TOTAL               |tHH      |tXX      |tYY  |tZZ    |tII     |Descripción breve |
+|Blasco Cuadrado, Reyes| HH      |25       |YY   |7     |7      |Implementación de Bot en Telegram, Exportar resultados a PDF, Generación de gráficas, Documentación|
+|Cardenal Gamito, Pablo| HH      |24       |YY   |11     |5	|Generación de gráficas, Documentación|
+|Cornac Fisas, José María| HH      |17	 |YY   |8     |4	|CSS+ HTML base + webresponsive + Modo nocturno, Exportar resultados a Excel, Documentación|
+|Pradas Fernández, Vanessa| HH      |24  |YY   |6     |4	|Generación de gráficas, Documentación|
+|Salado Asenjo, José| HH      |17	 |YY   |7     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Creación de vistas About Us y Contact Us, Documentación|
+|Sola Espinosa, Fernando Luis| HH      |33	 |XX   |7     |6	|Resultados y estadísticas, Documentación|
+|TOTAL               |tHH      |140      |txx  |46    |tII     |Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
