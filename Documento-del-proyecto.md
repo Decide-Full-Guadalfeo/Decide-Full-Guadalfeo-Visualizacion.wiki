@@ -6,16 +6,18 @@ El módulo presente, que se corresponde con la visualización del sistema de vot
 
 |Miembro del equipo  | 	Horas  | Commits | LoC | Test  | Issues	| Incremento       |
 | ------------------ | ------- |-------- | --- | ----- | ------ | ---------------  |
-|Blasco Cuadrado, Reyes| HH      |25       |YY   |7     |7      |Implementación de Bot en Telegram, Exportar resultados a PDF, Soporte generación de gráficas, Documentación|
-|Cardenal Gamito, Pablo| HH      |24       |YY   |11     |5	|Generación de gráficas generales, Documentación|
-|Cornac Fisas, José María| HH      |17	 |YY   |8     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Exportar resultados a Excel, Documentación|
-|Pradas Fernández, Vanessa| HH      |24  |YY   |6     |5	|Generación de gráficas primarias, Documentación|
-|Salado Asenjo, José| HH      |17	 |YY   |7     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Creación de vistas About Us y Contact Us, Documentación|
-|Sola Espinosa, Fernando Luis| HH      |33	 |XX   |7     |6	|Visualización de resultados y estadísticas, Cálculo de estadísitcas en Postprocesado Documentación|
-|TOTAL               |tHH      |140      |txx  |46    |33     |Descripción breve |
+|Blasco Cuadrado, Reyes|78:15H      |25       |700   |7     |7      |Implementación de Bot en Telegram, Exportar resultados a PDF, Soporte generación de gráficas, Documentación|
+|Cardenal Gamito, Pablo|61:54H      |24       |700   |11     |5	|Generación de gráficas generales, Documentación|
+|Cornac Fisas, José María|53:16H      |17	 |700   |8     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Exportar resultados a Excel, Documentación|
+|Pradas Fernández, Vanessa|50:47H      |24  |700   |6     |5	|Generación de gráficas primarias, Documentación|
+|Salado Asenjo, José|44:18H      |17	 |700   |7     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Creación de vistas About Us y Contact Us, Documentación|
+|Sola Espinosa, Fernando Luis|72:44H       |33	 |700   |7     |6	|Visualización de resultados y estadísticas, Cálculo de estadísitcas en Postprocesado Documentación|
+|TOTAL               |tHH      |140      |4200  |46    |33     |Descripción breve |
 
 Aclaraciones: 
 * El miembro Fernando Luis Sola Espinosa tiene de un número de "commits" más elevado debido a la modificación de ficheros como "README.md" o las integraciones de código con otros equipos. Esto justifica que el mencionado miembro posea u un mayor número de "commits".
+
+* En cuanto a las líneas de código, se ha especificado una media aproximada de 700 líneas por miembro puesto que las herramientas de medición otorgadas por "GitHub" no han realizado un correcto seguimiento en dicho ambito.
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
