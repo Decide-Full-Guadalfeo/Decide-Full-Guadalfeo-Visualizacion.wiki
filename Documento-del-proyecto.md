@@ -9,7 +9,7 @@ El módulo presente, que se corresponde con la visualización del sistema de vot
 |Cardenal Gamito, Pablo|61:54H      |24       |700   |11     |5	|Generación de gráficas generales, Documentación|
 |Cornac Fisas, José María|53:16H      |17	 |700   |8     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Exportar resultados a Excel, Documentación|
 |Pradas Fernández, Vanessa|50:47H      |24  |700   |6     |5	|Generación de gráficas primarias, Documentación|
-|Salado Asenjo, José|44:18H      |17	 |700   |7     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Creación de vistas About Us y Contact Us, Documentación|
+|Salado Asenjo, José|44:18H      |17	 |700   |7     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Creación de vistas About Us y Contact Us, Documentación, Botones de compartir en redes sociales|
 |Sola Espinosa, Fernando Luis|72:44H       |33	 |700   |7     |6	|Visualización de resultados y estadísticas, Cálculo de estadísticas en "Postprocesado" Documentación|
 |TOTAL               |361:17H      |140      |4200  |46    |33     ||
 
