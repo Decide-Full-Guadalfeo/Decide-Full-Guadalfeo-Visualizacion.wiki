@@ -11,13 +11,15 @@ El módulo presente, que se corresponde con la visualización del sistema de vot
 |Cornac Fisas, José María|53:16H      |17	 |700   |8     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Exportar resultados a Excel, Documentación|
 |Pradas Fernández, Vanessa|50:47H      |24  |700   |6     |5	|Generación de gráficas primarias, Documentación|
 |Salado Asenjo, José|44:18H      |17	 |700   |7     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Creación de vistas About Us y Contact Us, Documentación|
-|Sola Espinosa, Fernando Luis|72:44H       |33	 |700   |7     |6	|Visualización de resultados y estadísticas, Cálculo de estadísitcas en Postprocesado Documentación|
-|TOTAL               |361:17H      |140      |4200  |46    |33     |Descripción breve |
+|Sola Espinosa, Fernando Luis|72:44H       |33	 |700   |7     |6	|Visualización de resultados y estadísticas, Cálculo de estadísticas en "Postprocesado" Documentación|
+|TOTAL               |361:17H      |140      |4200  |46    |33     ||
 
 Aclaraciones: 
 * El miembro Fernando Luis Sola Espinosa tiene de un número de "commits" más elevado debido a la modificación de ficheros como "README.md" o las integraciones de código con otros equipos. Esto justifica que el mencionado miembro posea u un mayor número de "commits".
 
-* En cuanto a las líneas de código, se ha especificado una media aproximada de 700 líneas por miembro puesto que las herramientas de medición otorgadas por "GitHub" no han realizado un correcto seguimiento en dicho ambito.
+* En cuanto a las líneas de código, se ha especificado una media aproximada de 700 líneas por miembro puesto que las herramientas de medición otorgadas por "GitHub" no han realizado un correcto seguimiento en dicho ámbito.
+
+* El reporte que justifica las horas dedicadas al proyecto por cada miembro se ha extraído de la herramienta "Clockify" que hemos usado y es el siguiente: ["Report" de "Clockify"](https://github.com/reyblacua/PruebaEgc/blob/main/Decide-Full-Guadalfeo-Visualizaci%C3%B3n-Clockify_Summary_Report_11_01_2020-01_18_2021.pdf)
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
