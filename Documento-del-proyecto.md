@@ -1,5 +1,5 @@
 ## **1. Resumen ejecutivo**
- -- Meter un párrafo de introducción --
+El módulo presente, que se corresponde con la visualización de la web de Decide, proporciona diversas secciones, entre las que se encuentra la represetación de los datos en forma de gráficos y tablas, mostrados de forma simple y funcional para que el usuario comprenda sin dificultad alguna todos los datos expuestos. Además, proporciona un sistema para compartir los resultados de las votaciones mediante What'sApp, Twitter y Facebook, adaptado para difundir la información con su círculo de conocidos; así como otras características, como el modo oscuro, los filtros de contenido, un sistema de votación vía un bot de Telegram y correo electrónico, haciendo la web más interactiva. El sistema también, provee de dos enlaces en el pie de página para contactar con los desarrolladores y para obtener información sobre ellos.
 
 ## **1.1. Indicadores del proyecto**
 (debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)
@@ -397,8 +397,6 @@ El último paso para poder terminar todo el proceso de manera satisfactoria ser�
 ![Incidencia en la "pool" de "Closed".](https://github.com/reyblacua/PruebaEgc/blob/main/ClosedPropuestaDeCambio.PNG)
 
 ## **10. Conclusiones y trabajo futuro**
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
-
 Tras el desarrollo y finalización de todas las actividades de los "Sprints", el grupo se ha reunido para revisar el trabajo llevado a cabo con el objetivo de extraer aquellos elementos de caracter positivo o negativo que, tras su realización, supongan una mejoría en el futuro. 
 
 Entre los aspectos positivos, encontramos el uso de tecnologías actuales como Heroku, Codacy, Travis, Django, PuTTy, Virtual Box y Visual Studio Code. Además, consideramos que la colaboración con tres grupos más ha sido un cambio nuevo que nos proporcionará nuevas habilidades, como mayor coordinación, comunicación entre muchas personas de forma ordenada y gestionada, organización entre todos los grupos, entre las más destacadas. Todas estas mejorías han sido posibles mediante el uso de herramientas de trabajo en equipo como GitHub, ZenHub, Clokify; que nos han permitido tener un repositorio grupal para gestionar las tareas y el tiempo.
