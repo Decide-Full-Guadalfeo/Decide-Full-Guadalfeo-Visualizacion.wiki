@@ -1,9 +1,7 @@
 # **Decide-Full-Guadalfeo-Visualización**
-* grupo 1
-* ID de opera: el número asignado al proyecto (el de la URL)
 * Curso escolar: 2020/2021
-* Asignatura: Evolución y gestión de la configuración
-*  Milestone en el que se entrega la documentación: M3/M4
+* Asignatura: Evolución y Gestión de la Configuración
+*  Milestone en el que se entrega la documentación: M3
 ## **Miembros del grupo (en orden alfabético según apellido):**
 * [Blasco Cuadrado, Reyes](https://github.com/reyblacua)
 * [Cardenal Gamito, Pablo](https://github.com/pabcargam)
@@ -76,3 +74,18 @@
 * Acuerdos tomados:
   * Acuerdo 2021-03-01: Planteamiento de últimas tareas y aquellas para el "merge" con el resto de grupos.
   * Acuerdo 2021-03-02: Enumeración de las pruebas de la funcionalidad que van a ser desarrolladas.
+
+## **ACTA 2021-03**
+* Día: 11 de Enero de 2021
+* Asistentes: todos los miembros.
+* Duración: 1 hora y 25 minutos.
+* Acuerdos tomados:
+  * Acuerdo 2021-03-01: Planteamiento de últimas tareas y aquellas para el "merge" con el resto de grupos.
+  * Acuerdo 2021-03-02: Enumeración de las pruebas de la funcionalidad que van a ser desarrolladas.
+
+## **ACTA 2021-04**
+* Día: 17 de Enero de 2021
+* Asistentes: todos los miembros.
+* Duración: 1 hora.
+* Acuerdos tomados:
+  * Acuerdo 2021-04-01: Revisión de todo el entregable M3.
