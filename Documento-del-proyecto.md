@@ -12,7 +12,7 @@ El módulo presente, que se corresponde con la visualización del sistema de vot
 |Pradas Fernández, Vanessa| HH      |24  |YY   |6     |5	|Generación de gráficas, Documentación|
 |Salado Asenjo, José| HH      |17	 |YY   |7     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Creación de vistas About Us y Contact Us, Documentación|
 |Sola Espinosa, Fernando Luis| HH      |33	 |XX   |7     |6	|Resultados y estadísticas, Documentación|
-|TOTAL               |tHH      |140      |txx  |46    |tII     |Descripción breve |
+|TOTAL               |tHH      |140      |txx  |46    |32     |Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
