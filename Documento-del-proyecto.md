@@ -15,19 +15,11 @@ El módulo presente, que se corresponde con la visualización del sistema de vot
 |TOTAL               |361:17H      |140      |4200  |46    |33     ||
 
 Aclaraciones: 
-* El miembro Fernando Luis Sola Espinosa tiene de un número de "commits" más elevado debido a la modificación de ficheros como "README.md" o las integraciones de código con otros equipos. Esto justifica que el mencionado miembro posea u un mayor número de "commits".
+* El miembro Fernando Luis Sola Espinosa tiene de un número de "commits" más elevado debido a la modificación de ficheros como "README.md" o las integraciones de código con otros equipos. Esto justifica que el mencionado miembro posea un mayor número de "commits".
 
 * En cuanto a las líneas de código, se ha especificado una media aproximada de 700 líneas por miembro puesto que las herramientas de medición otorgadas por "GitHub" no han realizado un correcto seguimiento en dicho ámbito.
 
 * El reporte que justifica las horas dedicadas al proyecto por cada miembro se ha extraído de la herramienta "Clockify" que hemos usado y es el siguiente: ["Report" de "Clockify"](https://github.com/reyblacua/PruebaEgc/blob/main/Decide-Full-Guadalfeo-Visualizaci%C3%B3n-Clockify_Summary_Report_11_01_2020-01_18_2021.pdf)
-
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
-
-* Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-* LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-* Test: solo contar los test realizados por el equipo nuevos
-* Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-* Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ## **1.2. Integración con otros equipos**
 Los equipos con los que nos hemos integrado son los siguientes:
