@@ -2,7 +2,6 @@
 El módulo presente, que se corresponde con la visualización del sistema de votación "Decide", proporciona diversas secciones, entre las que se encuentra la representación de los datos en forma de gráficos y tablas, mostrados de forma simple y funcional para que el usuario comprenda sin dificultad alguna todos los datos expuestos. Además, proporciona un sistema para compartir los resultados de las votaciones mediante "What'sApp", "Twitter", "Facebook" y un "bot" de "Telegram", adaptado para difundir la información con su círculo de conocidos; así como otras características, como el modo oscuro, los filtros de contenido, haciendo la web más interactiva. El sistema también provee de dos enlaces, uno en el pie de página para contactar con los desarrolladores vía correo electrónico y otro para obtener información sobre ellos mediante "GitHub".
 
 ## **1.1. Indicadores del proyecto**
-(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)
 
 |Miembro del equipo  | 	Horas  | Commits | LoC | Test  | Issues	| Incremento       |
 | ------------------ | ------- |-------- | --- | ----- | ------ | ---------------  |
@@ -14,12 +13,17 @@ El módulo presente, que se corresponde con la visualización del sistema de vot
 |Sola Espinosa, Fernando Luis|72:44H       |33	 |700   |7     |6	|Visualización de resultados y estadísticas, Cálculo de estadísticas en "Postprocesado" Documentación|
 |TOTAL               |361:17H      |140      |4200  |46    |33     ||
 
-Aclaraciones: 
-* El miembro Fernando Luis Sola Espinosa tiene de un número de "commits" más elevado debido a la modificación de ficheros como "README.md" o las integraciones de código con otros equipos. Esto justifica que el mencionado miembro posea un mayor número de "commits".
-
-* En cuanto a las líneas de código, se ha especificado una media aproximada de 700 líneas por miembro puesto que las herramientas de medición otorgadas por "GitHub" no han realizado un correcto seguimiento en dicho ámbito.
+Evidencias: 
 
 * El reporte que justifica las horas dedicadas al proyecto por cada miembro se ha extraído de la herramienta "Clockify" que hemos usado y es el siguiente: ["Report" de "Clockify"](https://github.com/reyblacua/PruebaEgc/blob/main/Decide-Full-Guadalfeo-Visualizaci%C3%B3n-Clockify_Summary_Report_11_01_2020-01_18_2021.pdf)
+
+* El miembro Fernando Luis Sola Espinosa tiene de un número de "commits" más elevado debido a la modificación de ficheros como "README.md" o las integraciones de código con otros equipos. Esto justifica que el mencionado miembro posea un mayor número de "commits". Aquí podemos ver los ["Pulse Insights"](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion/pulse/monthly), aunque sólo mostrará un mes atrás y puede no mostrar todo el trabajo realizado.
+
+* En cuanto a las líneas de código, se ha especificado una media aproximada de 700 líneas por miembro puesto que las herramientas de medición otorgadas por "GitHub" no han realizado un correcto seguimiento en dicho ámbito, como podemos ver en ["Colaborators Insights"](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion/graphs/contributors).
+
+* Los test implementados se pueden consultar en el archivo "test.py" del módulo de visualización: ["Visualizer tests"](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion/blob/master/decide/visualizer/tests.py).
+
+* Las incidencias registradas pueden ser fácilmente visibles en ["Listado de incidencias"](https://github.com/Decide-Full-Guadalfeo/Decide-Full-Guadalfeo-Visualizacion/issues?q=label%3AIncidencia).
 
 ## **1.2. Integración con otros equipos**
 Los equipos con los que nos hemos integrado son los siguientes:
