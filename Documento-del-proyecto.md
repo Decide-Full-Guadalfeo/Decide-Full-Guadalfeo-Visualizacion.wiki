@@ -12,7 +12,7 @@ El módulo presente, que se corresponde con la visualización del sistema de vot
 |Pradas Fernández, Vanessa|50:47H      |24  |700   |6     |5	|Generación de gráficas primarias, Documentación|
 |Salado Asenjo, José|44:18H      |17	 |700   |7     |5	|CSS+ HTML base + webresponsive + Modo nocturno, Creación de vistas About Us y Contact Us, Documentación|
 |Sola Espinosa, Fernando Luis|72:44H       |33	 |700   |7     |6	|Visualización de resultados y estadísticas, Cálculo de estadísitcas en Postprocesado Documentación|
-|TOTAL               |tHH      |140      |4200  |46    |33     |Descripción breve |
+|TOTAL               |361:17H      |140      |4200  |46    |33     |Descripción breve |
 
 Aclaraciones: 
 * El miembro Fernando Luis Sola Espinosa tiene de un número de "commits" más elevado debido a la modificación de ficheros como "README.md" o las integraciones de código con otros equipos. Esto justifica que el mencionado miembro posea u un mayor número de "commits".
