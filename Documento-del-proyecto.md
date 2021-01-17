@@ -313,28 +313,28 @@ Los entregables de documentación en cuestión serán tres:
 
 
 ## **9. Ejercicio de propuesta de cambio**
-En este apartado se realizará una completa y extensa explicación de cómo lleva a cabo un ejercicio de propuesta de cambio nuestro Equipo de Desarrollo. Tras recibir la ya mencionada, en este caso en particular “La vista de envío correcto de los resultados de Telegram no tiene ningún estilo implementado”, el primer paso sería identificar si se trata de una adición de cualquier tipo (tratada como una tarea) o por el contrario se trata de un cambio de algún elemento o funcionalidad ya existente en el sistema (tratada como incidencia), la expuesta en este apartado será denominada una incidencia puesto que la vista ya existe y solo necesita cambios de estilo en ella. A continuación, tras su clasificación se procederá a dar de alta la tarea/incidencia en la herramienta “Zenhub” donde se seguirá el nombrado y la plantilla definida en el apartado “Gestión de incidencias”.
+En este apartado se realizará una completa y extensa explicación de cómo lleva a cabo un ejercicio de propuesta de cambio nuestro Equipo de Desarrollo. Tras recibir la ya mencionada, en este caso en particular “La vista de envío correcto de los resultados de Telegram no tiene ningún estilo implementado”, el primer paso sería identificar si se trata de una adición de cualquier tipo (tratada como una tarea) o, por el contrario, se trata de un cambio de algún elemento o funcionalidad ya existente en el sistema (tratada como incidencia). La expuesta en este apartado será denominada como una incidencia, puesto que la vista ya existe y solo necesita cambios de estilo en ella. A continuación, tras su clasificación se procederá a dar de alta la tarea/incidencia en la herramienta “ZenHub”, donde se seguirá el nombrado y la plantilla definida en el apartado “Gestión de incidencias”.
 
 Así quedaría el alta de la incidencia que abordamos en este apartado:
 
 ![Incidencia del sistema.](https://github.com/reyblacua/PruebaEgc/blob/main/PropuestaDeCambioDetailed.PNG)
 
-Después de su creación habrá que moverla entre las distintas “pools” de estado que nos otorga la herramienta, tanto para todas las tareas/incidencias como para esta en específico la ruta a seguir sería de “New Issue” a “Produck Backlog”, de esta a “Sprint Backlog”, cuando comience su desarrollo a “In Progress”, tras su finalización a “Done” (para que la herramienta generé correctamente los gráficos informativos sobre el workflow del Equipo de Desarrollo) y por último a “Closed” donde se dará por cerrada la tarea.
+Después de su creación habrá que moverla entre las distintas “pools” de estado que nos otorga la herramienta, tanto para todas las tareas/incidencias como para esta en específico la ruta a seguir sería de “New Issue” a “Produck Backlog”, de esta a “Sprint Backlog”, cuando comience su desarrollo a “In Progress”, tras su finalización a “Done” (para que la herramienta generé correctamente los gráficos informativos sobre el workflow del Equipo de Desarrollo) y, por último, a “Closed” donde se dará por cerrada la tarea.
 
-Una vez la incidencia se encontrase en la “pool” de “In Progress” se procederá a crear una nueva rama en la sección “Code” de “Github”, está partirá desde la rama “Develop” tal y como se indica en la explicación del “Gitflow” en “Gestión del código fuente”, a su vez la rama tendrá que cumplir con el nombrado especificado en la plantilla que se encuentra en el apartado mencionado anteriormente.
+Una vez la incidencia se encontrase en la “pool” de “In Progress” se procederá a crear una nueva rama en la sección “Code” de “GitHub”, que partirá desde la rama “Develop” tal y como se indica en la explicación del “Gitflow” en “Gestión del código fuente”, a su vez la rama tendrá que cumplir con el nombrado especificado en la plantilla que se encuentra en el apartado mencionado anteriormente.
 
-!["Pools" de "Zenhub".](https://github.com/reyblacua/PruebaEgc/blob/main/PoolPropuestaDeCambio.PNG)
+!["Pools" de "ZenHub".](https://github.com/reyblacua/PruebaEgc/blob/main/PoolPropuestaDeCambio.PNG)
 
-![Creación de una nueva rama desde "Github".](https://github.com/reyblacua/PruebaEgc/blob/main/CrearRamaPropuestaDeCambio.PNG)
+![Creación de una nueva rama desde "GitHub".](https://github.com/reyblacua/PruebaEgc/blob/main/CrearRamaPropuestaDeCambio.PNG)
 
-La creación de la rama también podría llevarse a cabo de manera alternativa haciendo uso de los comandos de “git” en la consola, para ello primero tendríamos que asegurarnos de que nos encontramos en la rama “develop”, a continuación, nos bajaríamos los cambios existentes en caso de haberlos en dicha rama y ya podríamos crear la rama “Task-131-Pablo” para después movernos a ella y poder trabajar. La secuencia de comandos a seguir sería la siguiente:
+La creación de la rama también podría llevarse a cabo de manera alternativa haciendo uso de los comandos de “git” en la consola, para ello primero tendríamos que asegurarnos de que nos encontramos en la rama “develop”, a continuación, nos bajaríamos los cambios existentes en caso de haberlos en dicha rama y, después ya podríamos crear la rama “Task-131-Pablo” para posteriormente movernos a ella y poder trabajar. La secuencia de comandos a seguir sería la siguiente:
 
 1.	“git checkout develop”
 2.	“git pull”
 3.	“git Branch Task-131-Pablo”
 4.	“git checkout Task-131-Pablo”
 
-En nuestro caso al crear la rama a través de “Github”, la elección de la misma para trabajar en ella tendrá lugar dentro del entorno de desarrollo que utilice cada miembro del Equipo de Desarrollo, que en nuestro caso sin excepción alguna es “Visual Studio Code”. Repetimos los mismos pasos que al realizarlo por consola, pero esta vez de forma visual.
+En nuestro caso al crear la rama a través de “GitHub”, la elección de la misma para trabajar en ella tendrá lugar dentro del entorno de desarrollo que utilice cada miembro del Equipo de Desarrollo, que en nuestro caso sin excepción alguna es “Visual Studio Code”. Repetimos los mismos pasos que al realizarlo por consola, pero esta vez de forma visual.
 
 ![Selección de la rama "Develop" en "Visual Studio Code".](https://github.com/reyblacua/PruebaEgc/blob/main/CambioRamaDevelopPropuestaDeCambio.PNG)
 
@@ -370,13 +370,13 @@ Ahora que ya está todo el entorno montado podemos proceder a cambiar el código
 
 ![Control del tiempo para la realización de la propuesta con la herramienta "Clockify".](https://github.com/reyblacua/PruebaEgc/blob/main/ControlTiempoPropuestaDeCambio.PNG)
 
-Después de llevar a cabo con éxito la tarea/incidencia se deberá añadir al área de “staging” y hacer “commit” de los cambios al repositorio local, para más tarde hacer “push” al repositorio remoto y, por último, pero no por ello menos importante, crear una “pull request” y tras la finalización de las comprobaciones automáticas pertinentes (“Codacy”, “TravisCI”), poder hacer “merge” de los cambios de dicha rama con la rama “develop”.
+Después de llevar a cabo con éxito la tarea/incidencia se deberá añadir al área de “staging” y hacer “commit” de los cambios al repositorio local, para más tarde hacer “push” al repositorio remoto y, por último, pero no por ello menos importante, crear una “pull request” y tras la finalización de las comprobaciones automáticas pertinentes (“Codacy”, “Travis CI”), poder hacer “merge” de los cambios de dicha rama con la rama “develop”.
 
 ![Acción de "Stage" y "Commit" desde "Visual Studio Code".](https://github.com/reyblacua/PruebaEgc/blob/main/CommitPropuestaDeCambio.PNG)
 
 ![Acción de "Push" desde "Visual Studio Code".](https://github.com/reyblacua/PruebaEgc/blob/main/PushearPropuestaDeCambio.png)
 
-![Crear una "Pull Request" desde "Github".](https://github.com/reyblacua/PruebaEgc/blob/main/PullRequestPropuestaDeCambio.PNG)
+![Crear una "Pull Request" desde "GitHub".](https://github.com/reyblacua/PruebaEgc/blob/main/PullRequestPropuestaDeCambio.PNG)
 
 ![Datos a rellenar a la hora de hacer una "Pull Request".](https://github.com/reyblacua/PruebaEgc/blob/main/PullRequest2PropuestaDeCambio.PNG)
 
